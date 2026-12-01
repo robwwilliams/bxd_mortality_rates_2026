@@ -1,0 +1,134 @@
+Tukey's 1 d.f. test for interaction between Vita and Soma loci, UM-HET3 (exploratory). 11768 published tests and 9352 control tests in 8 scans.
+
+1. Check: the omnibus LODs here against the published ones
+   Vita-Vita matrices (Supplementary Table 12.5 to 12.12): 3096 tests, largest difference 4.2e-12
+   Sheet 12.2 (rounded): 10600 of 11768 agree within 0.006; 1052 more are the LOD here with the zero after the decimal point dropped (3.097 shown as 3.97); 116 fit neither
+
+2. The omnibus test: published pairs and control pairs (3 d.f.: 440; 9 d.f.: 20680 tests)
+   per scan and family: tests at LOD >= 3.8 (and what chance gives: from the chi-square of each test's d.f., and for published pairs the mean and central 95%
+   of the permutations); tests passing Bonferroni 5% by the paper's rule (P = 10^-LOD) and by the F test on the test's own d.f.
+   F.42   Vita-Vita      387 tests, 3037 mice: LOD >= 3.8  19 (4.9%); chance  14.9, permutations 15.5 (7 to 25); pass by the paper's rule 19, on own d.f. 0; mean LOD 1.91
+   F.42   all published 1471 tests, 3037 mice: LOD >= 3.8  63 (4.3%); chance  58.7, permutations 61.0 (41 to 83); pass by the paper's rule 22, on own d.f. 0; mean LOD 1.91
+   F.42   control       1169 tests, 3037 mice: LOD >= 3.8  53 (4.5%); chance  48.4; pass by the paper's rule 26, on own d.f. 0; mean LOD 1.99
+   F.365  Vita-Vita      387 tests, 3011 mice: LOD >= 3.8  20 (5.2%); chance  14.9, permutations 15.2 (7 to 24); pass by the paper's rule 18, on own d.f. 0; mean LOD 1.87
+   F.365  all published 1471 tests, 3011 mice: LOD >= 3.8  53 (3.6%); chance  58.7, permutations 60.5 (40 to 81); pass by the paper's rule 21, on own d.f. 0; mean LOD 1.88
+   F.365  control       1169 tests, 3011 mice: LOD >= 3.8  50 (4.3%); chance  48.4; pass by the paper's rule 20, on own d.f. 0; mean LOD 1.96
+   F.740  Vita-Vita      387 tests, 2487 mice: LOD >= 3.8  15 (3.9%); chance  14.9, permutations 14.9 (7 to 24); pass by the paper's rule 12, on own d.f. 0; mean LOD 1.80
+   F.740  all published 1471 tests, 2487 mice: LOD >= 3.8  43 (2.9%); chance  58.7, permutations 60.6 (41 to 82); pass by the paper's rule 17, on own d.f. 0; mean LOD 1.84
+   F.740  control       1169 tests, 2487 mice: LOD >= 3.8  51 (4.4%); chance  48.4; pass by the paper's rule 20, on own d.f. 0; mean LOD 1.95
+   F.905  Vita-Vita      387 tests, 1471 mice: LOD >= 3.8  12 (3.1%); chance  14.9, permutations 15.0 (7 to 24); pass by the paper's rule 12, on own d.f. 0; mean LOD 1.80
+   F.905  all published 1471 tests, 1471 mice: LOD >= 3.8  49 (3.3%); chance  58.7, permutations 61.5 (41 to 84); pass by the paper's rule 20, on own d.f. 0; mean LOD 1.89
+   F.905  control       1169 tests, 1471 mice: LOD >= 3.8  48 (4.1%); chance  48.4; pass by the paper's rule 15, on own d.f. 0; mean LOD 1.95
+   M.42   Vita-Vita      387 tests, 3401 mice: LOD >= 3.8  22 (5.7%); chance  14.9, permutations 15.3 (7 to 25); pass by the paper's rule 22, on own d.f. 0; mean LOD 1.92
+   M.42   all published 1471 tests, 3401 mice: LOD >= 3.8  74 (5.0%); chance  58.7, permutations 60.9 (43 to 81); pass by the paper's rule 24, on own d.f. 0; mean LOD 1.95
+   M.42   control       1169 tests, 3401 mice: LOD >= 3.8  67 (5.7%); chance  48.4; pass by the paper's rule 26, on own d.f. 0; mean LOD 2.07
+   M.365  Vita-Vita      387 tests, 3238 mice: LOD >= 3.8  17 (4.4%); chance  14.9, permutations 14.9 (7 to 24); pass by the paper's rule 15, on own d.f. 0; mean LOD 1.83
+   M.365  all published 1471 tests, 3238 mice: LOD >= 3.8  61 (4.1%); chance  58.7, permutations 59.6 (40 to 82); pass by the paper's rule 23, on own d.f. 0; mean LOD 1.90
+   M.365  control       1169 tests, 3238 mice: LOD >= 3.8  52 (4.4%); chance  48.4; pass by the paper's rule 21, on own d.f. 0; mean LOD 2.05
+   M.740  Vita-Vita      387 tests, 2190 mice: LOD >= 3.8  22 (5.7%); chance  14.9, permutations 15.1 (7 to 25); pass by the paper's rule 15, on own d.f. 0; mean LOD 1.85
+   M.740  all published 1471 tests, 2190 mice: LOD >= 3.8  64 (4.4%); chance  58.7, permutations 60.7 (41 to 84); pass by the paper's rule 27, on own d.f. 0; mean LOD 1.89
+   M.740  control       1169 tests, 2190 mice: LOD >= 3.8  58 (5.0%); chance  48.4; pass by the paper's rule 26, on own d.f. 0; mean LOD 1.98
+   M.905  Vita-Vita      387 tests, 1269 mice: LOD >= 3.8  13 (3.4%); chance  14.9, permutations 15.3 (8 to 25); pass by the paper's rule 10, on own d.f. 0; mean LOD 1.81
+   M.905  all published 1471 tests, 1269 mice: LOD >= 3.8  60 (4.1%); chance  58.7, permutations 61.9 (43 to 86); pass by the paper's rule 17, on own d.f. 0; mean LOD 1.90
+   M.905  control       1169 tests, 1269 mice: LOD >= 3.8  63 (5.4%); chance  48.4; pass by the paper's rule 17, on own d.f. 0; mean LOD 2.05
+   Pairs at LOD >= 3.8 in both sexes at one T-age, against two independent draws
+   T42   Vita-Vita     female  19, male  22, shared  0 (independent draws: 1.1); Spearman correlation of female and male LODs 0.20
+   T42   all published female  63, male  74, shared  2 (independent draws: 3.2); Spearman correlation of female and male LODs 0.10
+   T42   control       female  53, male  67, shared  4 (independent draws: 3.0); Spearman correlation of female and male LODs 0.09
+   T365  Vita-Vita     female  20, male  17, shared  1 (independent draws: 0.9); Spearman correlation of female and male LODs 0.27
+   T365  all published female  53, male  61, shared  2 (independent draws: 2.2); Spearman correlation of female and male LODs 0.13
+   T365  control       female  50, male  52, shared  4 (independent draws: 2.2); Spearman correlation of female and male LODs 0.09
+   T740  Vita-Vita     female  15, male  22, shared  1 (independent draws: 0.9); Spearman correlation of female and male LODs 0.11
+   T740  all published female  43, male  64, shared  1 (independent draws: 1.9); Spearman correlation of female and male LODs 0.08
+   T740  control       female  51, male  58, shared  1 (independent draws: 2.5); Spearman correlation of female and male LODs 0.01
+   T905  Vita-Vita     female  12, male  13, shared  0 (independent draws: 0.4); Spearman correlation of female and male LODs 0.10
+   T905  all published female  49, male  60, shared  3 (independent draws: 2.0); Spearman correlation of female and male LODs 0.08
+   T905  control       female  48, male  63, shared  1 (independent draws: 2.6); Spearman correlation of female and male LODs -0.02
+
+3. Tukey's test, lifespan as days
+   per scan and family: share of tests with P < 0.05 (5% with no interaction); tests passing Bonferroni 5% and BH 10%; for published pairs the permutation 5%
+   threshold for the largest LOD, and the tests passing it; largest LOD; share of gamma > 0
+   F.42   Vita-Vita      387 tests: P < 0.05  4.9%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.30, passing 0; largest LOD 1.83; gamma > 0 48%
+   F.42   all published 1471 tests: P < 0.05  5.2%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.77, passing 0; largest LOD 3.12; gamma > 0 47%
+   F.42   control       1169 tests: P < 0.05  5.4%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.45; gamma > 0 47%
+   F.365  Vita-Vita      387 tests: P < 0.05  5.4%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.17, passing 0; largest LOD 2.03; gamma > 0 50%
+   F.365  all published 1471 tests: P < 0.05  5.2%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.81, passing 0; largest LOD 2.03; gamma > 0 49%
+   F.365  control       1169 tests: P < 0.05  5.0%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.82; gamma > 0 48%
+   F.740  Vita-Vita      387 tests: P < 0.05  5.7%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.07, passing 0; largest LOD 2.06; gamma > 0 51%
+   F.740  all published 1471 tests: P < 0.05  4.4%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.68, passing 0; largest LOD 2.78; gamma > 0 52%
+   F.740  control       1169 tests: P < 0.05  4.5%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 1.99; gamma > 0 47%
+   F.905  Vita-Vita      387 tests: P < 0.05  6.7%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.10, passing 0; largest LOD 2.84; gamma > 0 58%
+   F.905  all published 1471 tests: P < 0.05  5.2%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.68, passing 0; largest LOD 3.20; gamma > 0 57%
+   F.905  control       1169 tests: P < 0.05  5.0%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.10; gamma > 0 54%
+   M.42   Vita-Vita      387 tests: P < 0.05  5.7%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.13, passing 0; largest LOD 2.21; gamma > 0 42%
+   M.42   all published 1471 tests: P < 0.05  6.0%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.57, passing 0; largest LOD 2.84; gamma > 0 43%
+   M.42   control       1169 tests: P < 0.05  5.1%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.53; gamma > 0 43%
+   M.365  Vita-Vita      387 tests: P < 0.05  3.9%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.07, passing 0; largest LOD 1.98; gamma > 0 47%
+   M.365  all published 1471 tests: P < 0.05  4.3%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.59, passing 0; largest LOD 3.09; gamma > 0 46%
+   M.365  control       1169 tests: P < 0.05  6.3%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.44; gamma > 0 48%
+   M.740  Vita-Vita      387 tests: P < 0.05  6.2%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.09, passing 0; largest LOD 2.28; gamma > 0 57%
+   M.740  all published 1471 tests: P < 0.05  5.5%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.71, passing 0; largest LOD 3.04; gamma > 0 54%
+   M.740  control       1169 tests: P < 0.05  5.5%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.79; gamma > 0 53%
+   M.905  Vita-Vita      387 tests: P < 0.05  2.3%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.02, passing 0; largest LOD 2.26; gamma > 0 60%
+   M.905  all published 1471 tests: P < 0.05  4.6%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.54, passing 0; largest LOD 2.26; gamma > 0 56%
+   M.905  control       1169 tests: P < 0.05  4.8%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.75; gamma > 0 56%
+   The 15 largest LODs among published pairs (P.scan: the share of permutations whose largest LOD among all published pairs of the scan reaches it)
+   Vita15b  x Soma13b  F.905  LOD 3.20, P 1.4e-04, P.scan 0.150, gamma +1.6e+00; omnibus LOD 4.45; genotype spreads 10 and 3 days
+   Vita11c  x Soma2a   F.42   LOD 3.12, P 1.6e-04, P.scan 0.200, gamma +7.3e-01; omnibus LOD 3.98; genotype spreads 18 and 8 days
+   Soma7b   x Soma16a  M.365  LOD 3.09, P 1.7e-04, P.scan 0.174, gamma -1.2e+00; omnibus LOD 4.75; genotype spreads 10 and 10 days
+   Soma8a   x Soma17a  M.740  LOD 3.04, P 1.9e-04, P.scan 0.202, gamma -1.3e-01; omnibus LOD 4.28; genotype spreads 22 and 27 days
+   Vita17a  x Soma8a   M.740  LOD 2.87, P 3.0e-04, P.scan 0.307, gamma -1.4e-01; omnibus LOD 4.40; genotype spreads 26 and 22 days
+   Soma1b   x Soma8a   M.42   LOD 2.84, P 3.1e-04, P.scan 0.305, gamma -1.4e-01; omnibus LOD 4.58; genotype spreads 32 and 22 days
+   Vita5a   x Vita12a  F.905  LOD 2.84, P 3.3e-04, P.scan 0.311, gamma -6.0e-01; omnibus LOD 4.29; genotype spreads 8 and 13 days
+   Vita15a  x Soma13b  F.905  LOD 2.80, P 3.6e-04, P.scan 0.342, gamma +9.4e-01; omnibus LOD 5.23; genotype spreads 18 and 3 days
+   Vita11c  x Soma10a  M.740  LOD 2.79, P 3.6e-04, P.scan 0.378, gamma +1.7e+00; omnibus LOD 3.67; genotype spreads 9 and 6 days
+   Vita18a  x Soma4b   F.740  LOD 2.78, P 3.7e-04, P.scan 0.389, gamma -4.1e-01; omnibus LOD 6.08; genotype spreads 17 and 9 days
+   Vita17a  x Soma8b   F.42   LOD 2.57, P 6.1e-04, P.scan 0.549, gamma -4.0e-01; omnibus LOD 3.85; genotype spreads 15 and 13 days
+   Vita5a   x Soma12b  F.905  LOD 2.52, P 7.2e-04, P.scan 0.564, gamma -6.0e-01; omnibus LOD 4.14; genotype spreads 8 and 11 days
+   Vita11a  x Soma8a   F.42   LOD 2.46, P 8.0e-04, P.scan 0.648, gamma -1.6e-01; omnibus LOD 3.03; genotype spreads 19 and 28 days
+   Vita1d   x Soma11a  F.905  LOD 2.31, P 1.2e-03, P.scan 0.746, gamma +3.0e-01; omnibus LOD 3.18; genotype spreads 15 and 11 days
+   Vita1a   x Vita2a   M.740  LOD 2.28, P 1.3e-03, P.scan 0.790, gamma +1.1e-01; omnibus LOD 3.74; genotype spreads 32 and 20 days
+
+3. Tukey's test, lifespan as normal.score
+   per scan and family: share of tests with P < 0.05 (5% with no interaction); tests passing Bonferroni 5% and BH 10%; for published pairs the permutation 5%
+   threshold for the largest LOD, and the tests passing it; largest LOD; share of gamma > 0
+   F.42   Vita-Vita      387 tests: P < 0.05  5.7%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.30, passing 0; largest LOD 1.64; gamma > 0 50%
+   F.42   all published 1471 tests: P < 0.05  5.2%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.72, passing 0; largest LOD 2.45; gamma > 0 50%
+   F.42   control       1169 tests: P < 0.05  4.6%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.62; gamma > 0 48%
+   F.365  Vita-Vita      387 tests: P < 0.05  5.4%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.12, passing 0; largest LOD 1.90; gamma > 0 51%
+   F.365  all published 1471 tests: P < 0.05  5.6%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.73, passing 0; largest LOD 1.90; gamma > 0 51%
+   F.365  control       1169 tests: P < 0.05  4.7%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.67; gamma > 0 48%
+   F.740  Vita-Vita      387 tests: P < 0.05  4.4%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.08, passing 0; largest LOD 2.04; gamma > 0 49%
+   F.740  all published 1471 tests: P < 0.05  4.4%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.66, passing 0; largest LOD 2.47; gamma > 0 48%
+   F.740  control       1169 tests: P < 0.05  4.0%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 1.74; gamma > 0 48%
+   F.905  Vita-Vita      387 tests: P < 0.05  5.4%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.23, passing 0; largest LOD 2.32; gamma > 0 57%
+   F.905  all published 1471 tests: P < 0.05  4.6%; Bonferroni 2 (LOD 3.73); BH 10% 2; permutation threshold LOD 3.63, passing 2; largest LOD 4.30; gamma > 0 54%
+   F.905  control       1169 tests: P < 0.05  4.1%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.04; gamma > 0 51%
+   M.42   Vita-Vita      387 tests: P < 0.05  5.2%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.14, passing 0; largest LOD 1.84; gamma > 0 44%
+   M.42   all published 1471 tests: P < 0.05  5.4%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.63, passing 0; largest LOD 2.10; gamma > 0 44%
+   M.42   control       1169 tests: P < 0.05  4.9%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.12; gamma > 0 46%
+   M.365  Vita-Vita      387 tests: P < 0.05  4.1%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.20, passing 0; largest LOD 1.67; gamma > 0 47%
+   M.365  all published 1471 tests: P < 0.05  4.3%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.63, passing 0; largest LOD 2.72; gamma > 0 46%
+   M.365  control       1169 tests: P < 0.05  6.4%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.34; gamma > 0 48%
+   M.740  Vita-Vita      387 tests: P < 0.05  5.4%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.11, passing 0; largest LOD 1.86; gamma > 0 56%
+   M.740  all published 1471 tests: P < 0.05  5.3%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.68, passing 0; largest LOD 3.04; gamma > 0 51%
+   M.740  control       1169 tests: P < 0.05  4.9%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.31; gamma > 0 54%
+   M.905  Vita-Vita      387 tests: P < 0.05  2.8%; Bonferroni 0 (LOD 3.18); BH 10% 0; permutation threshold LOD 3.09, passing 0; largest LOD 2.66; gamma > 0 59%
+   M.905  all published 1471 tests: P < 0.05  4.1%; Bonferroni 0 (LOD 3.73); BH 10% 0; permutation threshold LOD 3.59, passing 0; largest LOD 2.66; gamma > 0 55%
+   M.905  control       1169 tests: P < 0.05  5.0%; Bonferroni 0 (LOD 3.64); BH 10% 0; permutation threshold LOD NA, passing NA; largest LOD 2.38; gamma > 0 53%
+   The 15 largest LODs among published pairs (P.scan: the share of permutations whose largest LOD among all published pairs of the scan reaches it)
+   Vita15a  x Soma13b  F.905  LOD 4.30, P 9.9e-06, P.scan 0.016, gamma +1.2e+02; omnibus LOD 5.23; genotype spreads 18 and 3 days
+   Vita15b  x Soma13b  F.905  LOD 3.93, P 2.4e-05, P.scan 0.031, gamma +1.6e+02; omnibus LOD 4.45; genotype spreads 10 and 3 days
+   Soma8a   x Soma17a  M.740  LOD 3.04, P 2.0e-04, P.scan 0.216, gamma -1.5e+01; omnibus LOD 4.28; genotype spreads 22 and 27 days
+   Vita1d   x Soma11a  F.905  LOD 2.85, P 3.2e-04, P.scan 0.330, gamma +3.7e+01; omnibus LOD 3.18; genotype spreads 15 and 11 days
+   Soma7b   x Soma16a  M.365  LOD 2.72, P 4.2e-04, P.scan 0.385, gamma -2.8e+02; omnibus LOD 4.75; genotype spreads 10 and 10 days
+   Vita17a  x Soma8a   M.740  LOD 2.68, P 4.6e-04, P.scan 0.448, gamma -1.5e+01; omnibus LOD 4.40; genotype spreads 26 and 22 days
+   Vita9c   x Vita15a  M.905  LOD 2.66, P 5.1e-04, P.scan 0.422, gamma +1.1e+01; omnibus LOD 4.39; genotype spreads 23 and 29 days
+   Vita4b   x Soma8a   M.905  LOD 2.59, P 6.1e-04, P.scan 0.486, gamma -1.7e+01; omnibus LOD 4.21; genotype spreads 21 and 17 days
+   Vita18a  x Soma4b   F.740  LOD 2.47, P 7.8e-04, P.scan 0.614, gamma -4.9e+01; omnibus LOD 6.08; genotype spreads 17 and 9 days
+   Vita11c  x Soma2a   F.42   LOD 2.45, P 8.2e-04, P.scan 0.646, gamma +1.3e+02; omnibus LOD 3.98; genotype spreads 18 and 8 days
+   Vita2a   x Soma17a  F.740  LOD 2.40, P 9.4e-04, P.scan 0.679, gamma +2.3e+01; omnibus LOD 3.49; genotype spreads 20 and 15 days
+   Vita17a  x Soma8b   F.42   LOD 2.34, P 1.1e-03, P.scan 0.738, gamma -7.4e+01; omnibus LOD 3.85; genotype spreads 15 and 13 days
+   Soma8b   x Soma13b  M.905  LOD 2.33, P 1.1e-03, P.scan 0.724, gamma +2.7e+01; omnibus LOD 3.57; genotype spreads 12 and 15 days
+   Vita5a   x Vita12a  F.905  LOD 2.32, P 1.2e-03, P.scan 0.760, gamma -4.5e+01; omnibus LOD 4.29; genotype spreads 8 and 13 days
+   Vita13a  x Soma8b   M.905  LOD 2.30, P 1.2e-03, P.scan 0.752, gamma +3.6e+01; omnibus LOD 3.81; genotype spreads 11 and 12 days

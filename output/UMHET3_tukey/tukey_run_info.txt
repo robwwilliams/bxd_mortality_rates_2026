@@ -1,0 +1,5 @@
+Run: 2026-11-30 19:08 CST on METISM5M.local - R version 4.6.1 (2026-06-24)
+Settings: SCALES days,normal.score N.CHUNKS 20 PERMUTATIONS.PER.CHUNK 50 SEED 20261130 COUNT.LOD 3.8 CORES 8
+Inputs (md5): tukey_mice.txt b1a6f8dbde13289fb098bae2e6afc789; tukey_genoprobs.txt.gz b4bacaabbad4a51e46342418dda7784f; tukey_loci.txt 2c6aba8a07050ae23d5e9b17f833a2df; tukey_pairs.txt a8a2b1c5344b9290bb6875386881e730
+Code (md5): tukey_interactions.R 120d745010d8802b7adbd039ec48e4ae
+Tests: 11768 published and 9352 control; permutations per scan and scale: 1000 ; minutes: 7.2
