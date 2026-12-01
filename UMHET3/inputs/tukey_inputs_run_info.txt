@@ -1,0 +1,4 @@
+Made: 2026-11-30 18:53 CST on METISM5M.local - R version 4.6.1 (2026-06-24) - qtl 1.74
+Mice: 6438 ; markers: 106 ; published tests: 11768 ; control markers (at least 20 Mb from every locus and each other): 50 ; control tests: 9352
+Sources (md5): S_Table_7_R:qtl_v1_cross-object_for_mapping_18Aug2025.csvr 0a59675c5e0d98b891334d47ac665ac8 ; S_Table_12_Epistasis_Vita_Soma_results_all_T-ages_14Feb2026.xlsx 75301663e6bca323cb14433a4e825a2f
+Written (md5): tukey_mice.txt b1a6f8dbde13289fb098bae2e6afc789; tukey_genoprobs.txt.gz b4bacaabbad4a51e46342418dda7784f; tukey_loci.txt 2c6aba8a07050ae23d5e9b17f833a2df; tukey_pairs.txt a8a2b1c5344b9290bb6875386881e730

@@ -162,7 +162,8 @@ Rscript UMHET3/Figures_Part3.R             # Figs 9-11
   - the clean copy of Supplementary Table 2;
   - the check of genotype calls on proximal Chr 1;
   - fits of mortality level and MRDT by Vita1a and Vita1b genotype, by sex, and by site and cohort;
-  - Figs 9–11.
+  - Figs 9–11;
+  - the pairwise interaction tests of Arends et al. 2026 on their own degrees of freedom, with Tukey's 1 d.f. test, control markers and permutations (`tukey_inputs.R`, `tukey_interactions.R`; inputs in `UMHET3/inputs/`).
 - [data/corrected/](./data/corrected/) holds our corrections to tables in `data/original/` (which stay as received), with the recorded values kept alongside.
 - [data/umhet3/](./data/umhet3/) holds the clean copy of Arends et al. Supplementary Table 2, with a README on its columns and on the genotype problem.
 - [tools/](./tools/) holds `svg2png.py`, `build_report.py` (Markdown note to HTML, Word, PDF and ZIP), `html2pdf.swift` and `pdftext.swift` (PDFs with macOS's own WebKit and PDFKit), and `digitize_km.py` (survival curves read from published figures).
