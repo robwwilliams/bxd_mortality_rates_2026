@@ -1,0 +1,5 @@
+Run: 2026-12-02 03:59 CST on METISM5M.local - R version 4.6.1 (2026-06-24)
+Settings: T.AGES 42,365,740,905 MODELS common,by.sex PERMUTATIONS 1000 SEED 20261202 COUNT.LOD 3.8 CORES 16
+Inputs (md5): tukey_mice.txt b1a6f8dbde13289fb098bae2e6afc789; tukey_genoprobs.txt.gz b4bacaabbad4a51e46342418dda7784f; tukey_loci.txt 2c6aba8a07050ae23d5e9b17f833a2df; tukey_pairs.txt a8a2b1c5344b9290bb6875386881e730; tukey_results.txt e8284022bb8fa1b0c311204e303b1791
+Code (md5): pooled_interactions.R 2d124c925ee7f86fdfacfc37d6676f92
+Tests: 11328 published and 9352 control; permutations per scan: 1000 ; minutes: 1.7

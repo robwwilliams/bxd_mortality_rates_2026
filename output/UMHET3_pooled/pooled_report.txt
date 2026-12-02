@@ -1,0 +1,73 @@
+The pairwise interaction test with the sexes pooled, UM-HET3 (exploratory). 11328 published tests and 9352 control tests in 8 scans (4 T-ages x 2 models). Pairs with VitaXa are left out.
+
+1. Check against lm(): the LOD, d.f. and P here, and from lm() fits of the two models as written
+   Vita1a             x Soma6b             T42.common   LOD 4.811038, lm 4.811038; d.f. 9, lm 9; P 8.6556e-03, lm 8.6556e-03
+   Control1_47481218  x Control3_3560133   T42.common   LOD 3.912614, lm 3.912614; d.f. 9, lm 9; P 3.5762e-02, lm 3.5762e-02
+   Vita11b            x Soma6a             T905.common  LOD 3.250194, lm 3.250194; d.f. 9, lm 9; P 9.5602e-02, lm 9.5602e-02
+   Control1_47481218  x Control3_3560133   T905.common  LOD 0.571767, lm 0.571767; d.f. 9, lm 9; P 9.7779e-01, lm 9.7779e-01
+   Vita1a             x Soma6b             T42.by.sex   LOD 5.009229, lm 5.009229; d.f. 9, lm 9; P 6.3793e-03, lm 6.3793e-03
+   Control1_47481218  x Control3_3560133   T42.by.sex   LOD 4.134170, lm 4.134170; d.f. 9, lm 9; P 2.5918e-02, lm 2.5918e-02
+   Vita11b            x Soma6a             T905.by.sex  LOD 3.502837, lm 3.502837; d.f. 9, lm 9; P 6.9283e-02, lm 6.9283e-02
+   Control1_47481218  x Control3_3560133   T905.by.sex  LOD 0.549189, lm 0.549189; d.f. 9, lm 9; P 9.8113e-01, lm 9.8113e-01
+   Permuted LODs, the shortcut of step 5 against refitting: largest difference 0.0e+00 (common), 0.0e+00 (by.sex)
+
+2. Per scan and family: tests at LOD >= 3.8 (and what chance gives: from the chi-square of each test's d.f., and the mean and central 95%
+   of the permutations); tests passing Bonferroni 5% on their own d.f.; the permutation 5% threshold for the largest LOD of the family, and the tests passing it;
+   the largest LOD, with its P times the number of tests
+   T42.common   Vita-Vita      359 tests, 6438 mice: LOD >= 3.8  12 (3.3%); chance  14.9, permutations 15.4 (7 to 25; 80.4% of them reach the count seen); Bonferroni 0 (LOD 7.14); permutation threshold LOD 7.15, passing 0; mean LOD 2.04; largest 5.44 (Vita4a x Vita10a; P x tests 1.00)
+   T42.common   all published 1416 tests, 6438 mice: LOD >= 3.8  60 (4.2%); chance  58.7, permutations 60.1 (41 to 81; 51.3% of them reach the count seen); Bonferroni 0 (LOD 7.88); permutation threshold LOD 7.79, passing 0; mean LOD 2.01; largest 7.15 (Vita10a x Soma4a; P x tests 0.20)
+   T42.common   control       1169 tests, 6438 mice: LOD >= 3.8  66 (5.6%); chance  48.4, permutations 49.6 (33 to 69; 5.3% of them reach the count seen); Bonferroni 0 (LOD 7.78); permutation threshold LOD 7.84, passing 0; mean LOD 2.03; largest 5.96 (Control11_50406377 x Control14_51891722; P x tests 1.00)
+   T365.common  Vita-Vita      359 tests, 6249 mice: LOD >= 3.8  11 (3.1%); chance  14.9, permutations 14.9 (7 to 24; 84.5% of them reach the count seen); Bonferroni 0 (LOD 7.14); permutation threshold LOD 7.23, passing 0; mean LOD 1.93; largest 4.69 (Vita11c x Vita18a; P x tests 1.00)
+   T365.common  all published 1416 tests, 6249 mice: LOD >= 3.8  49 (3.5%); chance  58.7, permutations 59.3 (41 to 80; 84.5% of them reach the count seen); Bonferroni 0 (LOD 7.88); permutation threshold LOD 7.86, passing 0; mean LOD 1.93; largest 5.70 (Soma2c x Soma8b; P x tests 1.00)
+   T365.common  control       1169 tests, 6249 mice: LOD >= 3.8  66 (5.6%); chance  48.4, permutations 49.5 (32 to 71; 4.5% of them reach the count seen); Bonferroni 0 (LOD 7.78); permutation threshold LOD 7.86, passing 0; mean LOD 2.04; largest 6.46 (Control1_187265585 x Control13_46752517; P x tests 0.60)
+   T740.common  Vita-Vita      359 tests, 4677 mice: LOD >= 3.8  19 (5.3%); chance  14.9, permutations 14.7 (7 to 24; 19.5% of them reach the count seen); Bonferroni 1 (LOD 7.14); permutation threshold LOD 7.06, passing 1; mean LOD 1.98; largest 7.46 (Vita4a x Vita10a; P x tests 0.03)
+   T740.common  all published 1416 tests, 4677 mice: LOD >= 3.8  63 (4.4%); chance  58.7, permutations 59.1 (41 to 81; 34.8% of them reach the count seen); Bonferroni 0 (LOD 7.88); permutation threshold LOD 7.86, passing 0; mean LOD 1.96; largest 7.46 (Vita4a x Vita10a; P x tests 0.12)
+   T740.common  control       1169 tests, 4677 mice: LOD >= 3.8  70 (6.0%); chance  48.4, permutations 50.3 (32 to 69; 2.3% of them reach the count seen); Bonferroni 0 (LOD 7.78); permutation threshold LOD 7.64, passing 0; mean LOD 2.02; largest 6.36 (Control5_24428320 x Control15_26449549; P x tests 0.72)
+   T905.common  Vita-Vita      359 tests, 2740 mice: LOD >= 3.8  10 (2.8%); chance  14.9, permutations 14.3 (7 to 24; 87.3% of them reach the count seen); Bonferroni 0 (LOD 7.14); permutation threshold LOD 7.07, passing 0; mean LOD 1.83; largest 4.86 (Vita13a x Vita17a; P x tests 1.00)
+   T905.common  all published 1416 tests, 2740 mice: LOD >= 3.8  53 (3.7%); chance  58.7, permutations 58.7 (40 to 80; 71.6% of them reach the count seen); Bonferroni 0 (LOD 7.88); permutation threshold LOD 7.80, passing 0; mean LOD 1.93; largest 6.42 (Vita17a x Soma13b; P x tests 0.82)
+   T905.common  control       1169 tests, 2740 mice: LOD >= 3.8  62 (5.3%); chance  48.4, permutations 50.8 (33 to 70; 13.0% of them reach the count seen); Bonferroni 0 (LOD 7.78); permutation threshold LOD 7.82, passing 0; mean LOD 1.99; largest 6.22 (Control7_41445025 x Control16_5606907; P x tests 0.95)
+   T42.by.sex   Vita-Vita      359 tests, 6438 mice: LOD >= 3.8  18 (5.0%); chance  14.9, permutations 15.3 (8 to 25; 29.6% of them reach the count seen); Bonferroni 0 (LOD 7.14); permutation threshold LOD 7.16, passing 0; mean LOD 2.05; largest 5.43 (Vita1d x Vita9b; P x tests 1.00)
+   T42.by.sex   all published 1416 tests, 6438 mice: LOD >= 3.8  67 (4.7%); chance  58.7, permutations 61.0 (42 to 83; 28.5% of them reach the count seen); Bonferroni 0 (LOD 7.88); permutation threshold LOD 7.89, passing 0; mean LOD 2.02; largest 6.68 (Vita10a x Soma4a; P x tests 0.50)
+   T42.by.sex   control       1169 tests, 6438 mice: LOD >= 3.8  71 (6.1%); chance  48.4, permutations 50.3 (34 to 70; 2.4% of them reach the count seen); Bonferroni 0 (LOD 7.78); permutation threshold LOD 7.83, passing 0; mean LOD 2.04; largest 6.41 (Control11_50406377 x Control14_51891722; P x tests 0.67)
+   T365.by.sex  Vita-Vita      359 tests, 6249 mice: LOD >= 3.8  14 (3.9%); chance  14.9, permutations 15.1 (7 to 25; 62.9% of them reach the count seen); Bonferroni 0 (LOD 7.14); permutation threshold LOD 7.16, passing 0; mean LOD 1.94; largest 4.66 (Vita11c x Vita18a; P x tests 1.00)
+   T365.by.sex  all published 1416 tests, 6249 mice: LOD >= 3.8  54 (3.8%); chance  58.7, permutations 60.2 (41 to 81; 74.0% of them reach the count seen); Bonferroni 0 (LOD 7.88); permutation threshold LOD 7.94, passing 0; mean LOD 1.94; largest 5.18 (Vita14a x Soma4a; P x tests 1.00)
+   T365.by.sex  control       1169 tests, 6249 mice: LOD >= 3.8  68 (5.8%); chance  48.4, permutations 50.2 (33 to 69; 3.6% of them reach the count seen); Bonferroni 0 (LOD 7.78); permutation threshold LOD 7.81, passing 0; mean LOD 2.04; largest 6.48 (Control5_132081656 x Control9_73015018; P x tests 0.59)
+   T740.by.sex  Vita-Vita      359 tests, 4677 mice: LOD >= 3.8  19 (5.3%); chance  14.9, permutations 14.8 (7 to 24; 18.2% of them reach the count seen); Bonferroni 0 (LOD 7.14); permutation threshold LOD 7.23, passing 0; mean LOD 1.97; largest 7.04 (Vita4a x Vita10a; P x tests 0.07)
+   T740.by.sex  all published 1416 tests, 4677 mice: LOD >= 3.8  69 (4.9%); chance  58.7, permutations 59.9 (40 to 83; 20.0% of them reach the count seen); Bonferroni 0 (LOD 7.88); permutation threshold LOD 7.95, passing 0; mean LOD 1.96; largest 7.04 (Vita4a x Vita10a; P x tests 0.27)
+   T740.by.sex  control       1169 tests, 4677 mice: LOD >= 3.8  69 (5.9%); chance  48.4, permutations 50.6 (34 to 71; 3.9% of them reach the count seen); Bonferroni 0 (LOD 7.78); permutation threshold LOD 7.78, passing 0; mean LOD 2.02; largest 6.38 (Control5_24428320 x Control15_26449549; P x tests 0.72)
+   T905.by.sex  Vita-Vita      359 tests, 2740 mice: LOD >= 3.8  10 (2.8%); chance  14.9, permutations 14.9 (7 to 24; 89.1% of them reach the count seen); Bonferroni 0 (LOD 7.14); permutation threshold LOD 7.14, passing 0; mean LOD 1.85; largest 5.16 (Vita13a x Vita17a; P x tests 1.00)
+   T905.by.sex  all published 1416 tests, 2740 mice: LOD >= 3.8  55 (3.9%); chance  58.7, permutations 60.1 (42 to 81; 69.3% of them reach the count seen); Bonferroni 0 (LOD 7.88); permutation threshold LOD 7.72, passing 0; mean LOD 1.95; largest 6.63 (Vita17a x Soma13b; P x tests 0.61)
+   T905.by.sex  control       1169 tests, 2740 mice: LOD >= 3.8  62 (5.3%); chance  48.4, permutations 52.2 (33 to 74; 16.0% of them reach the count seen); Bonferroni 0 (LOD 7.78); permutation threshold LOD 7.89, passing 0; mean LOD 2.00; largest 6.42 (Control7_41445025 x Control16_5606907; P x tests 0.72)
+
+3. The 12 largest LODs among published pairs, each model (P.scan: the share of permutations whose largest LOD among the published pairs of the scan reaches it;
+   LOD F and LOD M: the per-sex LODs of the same pair and T-age, from tukey_interactions.R)
+   common  Vita4a   x Vita10a  T740 LOD 7.46, P 8.3e-05, P.scan 0.096; LOD F 4.17, LOD M 4.08
+   common  Vita10a  x Soma4a   T42  LOD 7.15, P 1.4e-04, P.scan 0.172; LOD F 4.96, LOD M 3.62
+   common  Vita18a  x Soma6a   T740 LOD 6.81, P 2.8e-04, P.scan 0.266; LOD F 3.15, LOD M 6.47
+   common  Vita9c   x Soma8a   T740 LOD 6.42, P 5.5e-04, P.scan 0.442; LOD F 4.26, LOD M 2.63
+   common  Vita17a  x Soma13b  T905 LOD 6.42, P 5.8e-04, P.scan 0.475; LOD F 6.15, LOD M 3.98
+   common  Soma13b  x Soma17a  T905 LOD 6.34, P 6.6e-04, P.scan 0.520; LOD F 6.19, LOD M 3.54
+   common  Vita5a   x Soma3b   T905 LOD 6.32, P 6.9e-04, P.scan 0.532; LOD F 2.43, LOD M 5.78
+   common  Vita10a  x Soma4a   T740 LOD 6.24, P 7.6e-04, P.scan 0.568; LOD F 4.44, LOD M 3.25
+   common  Soma3b   x Soma10a  T42  LOD 5.76, P 1.7e-03, P.scan 0.870; LOD F 2.90, LOD M 4.41
+   common  Vita6a   x Vita12a  T740 LOD 5.75, P 1.8e-03, P.scan 0.854; LOD F 5.11, LOD M 2.94
+   common  Vita13a  x Soma12b  T740 LOD 5.71, P 1.9e-03, P.scan 0.870; LOD F 1.38, LOD M 6.52
+   common  Soma2c   x Soma8b   T365 LOD 5.70, P 1.9e-03, P.scan 0.885; LOD F 5.45, LOD M 2.23
+   by.sex  Vita4a   x Vita10a  T740 LOD 7.04, P 1.9e-04, P.scan 0.207; LOD F 4.17, LOD M 4.08
+   by.sex  Vita10a  x Soma4a   T42  LOD 6.68, P 3.5e-04, P.scan 0.342; LOD F 4.96, LOD M 3.62
+   by.sex  Vita17a  x Soma13b  T905 LOD 6.63, P 4.3e-04, P.scan 0.354; LOD F 6.15, LOD M 3.98
+   by.sex  Soma13b  x Soma17a  T905 LOD 6.62, P 4.4e-04, P.scan 0.357; LOD F 6.19, LOD M 3.54
+   by.sex  Vita18a  x Soma6a   T740 LOD 6.62, P 4.1e-04, P.scan 0.379; LOD F 3.15, LOD M 6.47
+   by.sex  Vita5a   x Soma3b   T905 LOD 6.40, P 6.4e-04, P.scan 0.480; LOD F 2.43, LOD M 5.78
+   by.sex  Vita9c   x Soma8a   T740 LOD 6.35, P 6.5e-04, P.scan 0.535; LOD F 4.26, LOD M 2.63
+   by.sex  Vita10a  x Soma4a   T740 LOD 5.78, P 1.8e-03, P.scan 0.862; LOD F 4.44, LOD M 3.25
+   by.sex  Vita6a   x Vita12a  T740 LOD 5.74, P 1.9e-03, P.scan 0.874; LOD F 5.11, LOD M 2.94
+   by.sex  Vita6b   x Vita12a  T740 LOD 5.73, P 1.9e-03, P.scan 0.879; LOD F 4.47, LOD M 3.00
+   by.sex  Vita13a  x Soma12b  T740 LOD 5.68, P 2.1e-03, P.scan 0.895; LOD F 1.38, LOD M 6.52
+   by.sex  Soma3b   x Soma10a  T42  LOD 5.59, P 2.4e-03, P.scan 0.938; LOD F 2.90, LOD M 4.41
+
+4. The two models against each other: Spearman correlation of their LODs over the published pairs, per T-age
+   T42  correlation 0.982; with the per-sex LODs: common 0.36 (F) and 0.63 (M)
+   T365 correlation 0.985; with the per-sex LODs: common 0.42 (F) and 0.60 (M)
+   T740 correlation 0.990; with the per-sex LODs: common 0.50 (F) and 0.49 (M)
+   T905 correlation 0.989; with the per-sex LODs: common 0.49 (F) and 0.44 (M)
