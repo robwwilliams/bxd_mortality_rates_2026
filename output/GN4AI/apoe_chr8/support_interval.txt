@@ -1,0 +1,5 @@
+edge	marker	mb	lod	recombinant.strains
+proximal flank (outside)	rs31972196	75.38	1.756	BXD86
+first marker inside	rsm10000005486	75.59	2.664	
+last marker inside	rs219116007	77.44	3.94	
+distal flank (outside)	rsm10000005502	79.7	1.681	BXD101, BXD40, BXD45, BXD79

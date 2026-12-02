@@ -1,0 +1,2 @@
+position	change	transcript	codon	residue	uniprot.mouse.residue	human.residue	window.identity	within
+77277172	C>T	NM_030113.2	AGC>AAC	S668N	S	S	18	Region Disordered 622-714

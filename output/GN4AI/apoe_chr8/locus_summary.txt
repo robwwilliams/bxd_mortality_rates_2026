@@ -1,0 +1,4 @@
+scan	peak.marker	plateau.from.mb	plateau.to.mb	peak.score	top.chromosomes	threshold	threshold.kind
+GEMMA per mouse, raw (-log10 P)	rsm10000005493	76.94	77.44	4.959	Chr 8 4.96, Chr 13 3.52, Chr 1 3.03, Chr 15 2.69, Chr 5 2.42	5.624	Bonferroni 0.05
+GEMMA per mouse, adjusted for age and diet (-log10 P)	rsm10000005493	76.94	77.44	5.936	Chr 8 5.94, Chr 13 4.1, Chr 1 3.11, Chr 15 2.62, Chr 5 2.33	5.624	Bonferroni 0.05
+R/qtl, strain means adjusted for age and diet (LOD)	rs36826838	76.95	77.44	3.94	Chr 8 3.94, Chr 13 2.84, Chr 1 2.66, Chr 5 2.5, Chr 15 2.33	3.83	1,000 permutations, significant (genome-wide P 0.05)

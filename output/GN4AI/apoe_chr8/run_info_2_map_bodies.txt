@@ -1,0 +1,14 @@
+Run: 2026-12-01 19:15:25 CST
+R: R version 4.6.1 (2026-06-24)
+
+Settings:
+  trait = JAX-BXD-Hip-Pro-0219::8721_LQAEIFQAR_2
+  permutations = 1000
+
+Inputs (md5):
+  011a7a9d5111b90ad9e27d6374457cc3  data/local/GN4AI/apoe_chr8/values/JAX-BXD-Hip-Pro-0219__8721_LQAEIFQAR_2.json
+  5e1e74220759664af72bced75d12f1cf  data/local/GN4AI/apoe_chr8/case_attributes_BXD-Longevity.json
+
+Code (md5):
+  f5471f6d892005ac291be7e1ace91e05  GN4AI/apoe_chr8/2_map_bodies.R
+  c1d864fc3df644eb4cc73bc751e236bc  GN4AI/apoe_chr8/apoe_chr8_functions.R

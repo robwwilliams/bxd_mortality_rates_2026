@@ -1,0 +1,6 @@
+gene	from.mb	to.mb	kb	variants	per.kb	indels	exonic	coding
+Nr3c2	76.9	77.25	342.7	117	0.3414	10	1	0
+Arhgap10	77.25	77.52	267.6	915	3.419	60	13	2
+Prmt9	77.55	77.58	31.94	0	0	0	0	0
+Tmem184c	77.6	77.61	14.74	0	0	0	0	0
+Ednra	77.66	77.72	61.42	0	0	0	0	0

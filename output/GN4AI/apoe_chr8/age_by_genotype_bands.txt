@@ -1,0 +1,4 @@
+age	D.minus.B	mice.B	mice.D	strains.B	strains.D
+under 1 year	0.1461	13	45	6	16
+1-2 years	0.3114	42	64	9	20
+over 2 years	0.2314	6	4	3	4
