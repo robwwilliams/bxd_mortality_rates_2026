@@ -1,0 +1,82 @@
+The anchor Vita1a against the other Vita loci, UM-HET3 (exploratory; no model fitted here). Pooled model: common. Pairs with VitaXa are not in the pooled scan.
+
+1. Vita1a in each analysis and T-age: its best partner, that partner's P after Bonferroni over the partners, the partners with P < 0.05 (chance: 5%),
+   and the set test of all its partners together
+   females  T42  25 partners: best Vita6b   LOD 5.47, P 0.0030, corrected 0.07; P < 0.05 in 3; set test P 0.076
+   females  T365 25 partners: best Vita6b   LOD 5.08, P 0.0057, corrected 0.14; P < 0.05 in 3; set test P 0.578
+   females  T740 25 partners: best Vita6b   LOD 3.85, P 0.0406, corrected 1.00; P < 0.05 in 1; set test P 0.635
+   females  T905 25 partners: best Vita18a  LOD 3.53, P 0.0673, corrected 1.00; P < 0.05 in 0; set test P 0.549
+   males    T42  25 partners: best Vita11c  LOD 4.33, P 0.0192, corrected 0.48; P < 0.05 in 1; set test P 0.542
+   males    T365 25 partners: best Vita11c  LOD 3.27, P 0.0925, corrected 1.00; P < 0.05 in 0; set test P 0.571
+   males    T740 25 partners: best Vita3a   LOD 4.16, P 0.0256, corrected 0.64; P < 0.05 in 3; set test P 0.421
+   males    T905 25 partners: best Vita14b  LOD 3.34, P 0.0886, corrected 1.00; P < 0.05 in 0; set test P 0.847
+   pooled   T42  24 partners: best Vita6b   LOD 4.53, P 0.0137, corrected 0.33; P < 0.05 in 3; set test P 0.077
+   pooled   T365 24 partners: best Vita9a   LOD 3.68, P 0.0503, corrected 1.00; P < 0.05 in 0; set test P 0.131
+   pooled   T740 24 partners: best Vita6a   LOD 4.22, P 0.0225, corrected 0.54; P < 0.05 in 3; set test P 0.242
+   pooled   T905 24 partners: best Vita6a   LOD 3.46, P 0.0711, corrected 1.00; P < 0.05 in 0; set test P 0.823
+
+2. Every partner of Vita1a at T42: LOD (P) in females, in males and with the sexes pooled
+   Vita6b   females  5.47 (0.0030)   males  1.47 (0.6659)   pooled  4.53 (0.0137)
+   Vita11a  females  4.68 (0.0110)   males  3.45 (0.0715)   pooled  3.18 (0.1030)
+   Vita9a   females  4.65 (0.0116)   males  3.19 (0.1034)   pooled  4.23 (0.0219)
+   VitaXa   females  1.69 (0.0523)   males  0.68 (0.3752)   pooled       not tested
+   Vita6a   females  2.72 (0.1896)   males  3.32 (0.0858)   pooled  3.76 (0.0450)
+   Vita5a   females  2.57 (0.2289)   males  2.11 (0.3780)   pooled  2.45 (0.2583)
+   Vita2a   females  2.54 (0.2378)   males  1.58 (0.6119)   pooled  3.15 (0.1072)
+   Vita4a   females  2.51 (0.2435)   males  0.90 (0.9047)   pooled  2.04 (0.4037)
+   Vita9b   females  2.33 (0.3000)   males  1.13 (0.8205)   pooled  2.06 (0.3953)
+   Vita2b   females  2.32 (0.3041)   males  1.41 (0.6935)   pooled  2.70 (0.1928)
+   Vita13a  females  2.12 (0.3763)   males  0.91 (0.9005)   pooled  2.36 (0.2870)
+   Vita14b  females  2.05 (0.4036)   males  1.85 (0.4888)   pooled  2.69 (0.1946)
+   Vita4b   females  1.99 (0.4280)   males  1.30 (0.7455)   pooled  2.02 (0.4146)
+   Vita10a  females  1.92 (0.4575)   males  2.56 (0.2301)   pooled  1.64 (0.5821)
+   Vita14a  females  1.86 (0.4844)   males  0.91 (0.9000)   pooled  1.54 (0.6323)
+   Vita15b  females  1.63 (0.5907)   males  3.22 (0.0988)   pooled  2.45 (0.2596)
+   Vita9c   females  1.58 (0.6129)   males  1.06 (0.8471)   pooled  1.31 (0.7400)
+   Vita12a  females  1.53 (0.6365)   males  2.76 (0.1809)   pooled  2.46 (0.2560)
+   Vita17a  females  1.50 (0.6521)   males  1.32 (0.7340)   pooled  1.71 (0.5480)
+   Vita2c   females  1.43 (0.6876)   males  1.50 (0.6520)   pooled  0.92 (0.8976)
+   Vita11b  females  1.40 (0.6997)   males  2.02 (0.4161)   pooled  0.55 (0.9803)
+   Vita18a  females  1.30 (0.7463)   males  1.19 (0.7937)   pooled  0.94 (0.8906)
+   Vita15a  females  1.04 (0.8537)   males  1.95 (0.4454)   pooled  1.66 (0.5724)
+   Vita3a   females  0.97 (0.8799)   males  0.81 (0.9306)   pooled  0.79 (0.9335)
+   Vita11c  females  0.39 (0.9945)   males  4.33 (0.0192)   pooled  2.34 (0.2929)
+
+3. Every Vita locus as the anchor: 344 anchor scans (29 loci x 3 analyses x 4 T-ages, less VitaXa pooled)
+   Share of anchor scans with set test P < 0.05: 4.9% (chance: 5%). Share with a best partner passing Bonferroni over its partners: 2.9% (chance: 5%)
+   Vita1a, females  T42 : rank  27 of 344 by the set test, rank  20 by its best partner
+   Vita1a, females  T365: rank 199 of 344 by the set test, rank  34 by its best partner
+   Vita1a, females  T740: rank 213 of 344 by the set test, rank 344 by its best partner
+   Vita1a, females  T905: rank 185 of 344 by the set test, rank 344 by its best partner
+   Vita1a, males    T42 : rank 181 of 344 by the set test, rank 126 by its best partner
+   Vita1a, males    T365: rank 196 of 344 by the set test, rank 344 by its best partner
+   Vita1a, males    T740: rank 152 of 344 by the set test, rank 163 by its best partner
+   Vita1a, males    T905: rank 276 of 344 by the set test, rank 344 by its best partner
+   Vita1a, pooled   T42 : rank  28 of 344 by the set test, rank  87 by its best partner
+   Vita1a, pooled   T365: rank  52 of 344 by the set test, rank 344 by its best partner
+   Vita1a, pooled   T740: rank  90 of 344 by the set test, rank 142 by its best partner
+   Vita1a, pooled   T905: rank 267 of 344 by the set test, rank 344 by its best partner
+   The five anchor scans with the smallest corrected P of a best partner:
+   Vita4a   pooled   T740 best Vita10a  LOD 7.46, corrected P 0.002; set test P 0.6514
+   Vita10a  pooled   T740 best Vita4a   LOD 7.46, corrected P 0.002; set test P 0.7391
+   Vita11c  females  T740 best Vita12a  LOD 7.02, corrected P 0.005; set test P 0.0229
+   Vita12a  females  T740 best Vita11c  LOD 7.02, corrected P 0.006; set test P 0.2620
+   Vita12a  males    T740 best Vita13a  LOD 5.95, corrected P 0.037; set test P 0.0001
+
+4. The pairs among the Vita loci with the fewest genes (Vita1a 14, Vita1b 42, Vita14b 67, Vita15b 123; on different chromosomes): LOD (P), each T-age
+   Vita14b  x Vita15b  females   T42   3.17 (0.106)  T365  3.33 (0.086)  T740  1.85 (0.491)  T905  1.91 (0.468) 
+   Vita14b  x Vita15b  males     T42   3.31 (0.087)  T365  2.13 (0.372)  T740  1.33 (0.733)  T905  0.99 (0.879) 
+   Vita14b  x Vita15b  pooled    T42   2.34 (0.293)  T365  1.43 (0.683)  T740  1.44 (0.680)  T905  1.27 (0.762) 
+   Vita1b   x Vita14b  females   T42   2.73 (0.187)  T365  3.41 (0.076)  T740  2.27 (0.323)  T905  1.37 (0.717) 
+   Vita1b   x Vita14b  males     T42   2.04 (0.408)  T365  2.76 (0.180)  T740  3.60 (0.059)  T905  1.84 (0.501) 
+   Vita1b   x Vita14b  pooled    T42   2.84 (0.161)  T365  2.79 (0.171)  T740  1.96 (0.439)  T905  0.76 (0.943) 
+   Vita1a   x Vita14b  females   T42   2.05 (0.404)  T365  2.83 (0.167)  T740  1.82 (0.504)  T905  1.87 (0.487) 
+   Vita1a   x Vita14b  males     T42   1.85 (0.489)  T365  2.42 (0.272)  T740  1.91 (0.465)  T905  3.34 (0.089) 
+   Vita1a   x Vita14b  pooled    T42   2.69 (0.195)  T365  3.26 (0.092)  T740  1.72 (0.546)  T905  1.16 (0.810) 
+   Vita1a   x Vita15b  females   T42   1.63 (0.591)  T365  1.47 (0.667)  T740  1.62 (0.595)  T905  2.61 (0.224) 
+   Vita1a   x Vita15b  males     T42   3.22 (0.099)  T365  2.50 (0.248)  T740  0.60 (0.974)  T905  2.77 (0.186) 
+   Vita1a   x Vita15b  pooled    T42   2.45 (0.260)  T365  2.01 (0.415)  T740  0.82 (0.928)  T905  2.55 (0.235) 
+   Vita1b   x Vita15b  females   T42   0.80 (0.932)  T365  0.63 (0.969)  T740  1.65 (0.582)  T905  4.00 (0.034) 
+   Vita1b   x Vita15b  males     T42   2.22 (0.337)  T365  3.82 (0.042)  T740  1.07 (0.844)  T905  1.64 (0.593) 
+   Vita1b   x Vita15b  pooled    T42   1.45 (0.674)  T365  2.36 (0.288)  T740  1.22 (0.780)  T905  2.79 (0.175) 
+   5 pairs x 3 analyses x 4 T-ages = 60 tests; smallest P 0.0339 (x tests = 1.00)
