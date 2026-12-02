@@ -1,0 +1,93 @@
+Power to detect an interaction between two loci in UM-HET3 mice (planning calculation; epistasis_power.R)
+
+Table A. The mice alive at T42 and the spread of lifespan after site, cohort and treatment (and sex when pooled)
+  female  mice  3037 (47.2%)  residual SD 172.5 days  coefficients without the interaction 18
+  male    mice  3401 (52.8%)  residual SD 222.8 days  coefficients without the interaction 18
+  pooled  mice  6438 (100.0%)  residual SD 201.7 days  coefficients without the interaction 19
+
+Table B. Thresholds: the LOD a test must reach (P = 0.05 / tests, on its own d.f.) and the signal needed for 80% power
+  Any interaction (9 d.f.)             a list of 41 pairs       tests     41  LOD 5.94  signal 28.2
+  Any interaction (9 d.f.)             387 Vita-Vita pairs      tests    387  LOD 7.18  signal 34.9
+  Any interaction (9 d.f.)             1,471 pairs (one scan)   tests   1471  LOD 7.90  signal 38.7
+  Any interaction (9 d.f.)             2,942 (both sexes)       tests   2942  LOD 8.26  signal 40.6
+  Any interaction (9 d.f.)             11,768 (eight scans)     tests  11768  LOD 8.99  signal 44.4
+  Haplotype by haplotype (4 d.f.)      a list of 41 pairs       tests     41  LOD 3.91  signal 22.6
+  Haplotype by haplotype (4 d.f.)      387 Vita-Vita pairs      tests    387  LOD 4.98  signal 28.5
+  Haplotype by haplotype (4 d.f.)      1,471 pairs (one scan)   tests   1471  LOD 5.61  signal 31.9
+  Haplotype by haplotype (4 d.f.)      2,942 (both sexes)       tests   2942  LOD 5.94  signal 33.6
+  Haplotype by haplotype (4 d.f.)      11,768 (eight scans)     tests  11768  LOD 6.58  signal 37.0
+  Four single contrasts (1 d.f. each)  a list of 41 pairs       tests    164  LOD 2.83  signal 19.8
+  Four single contrasts (1 d.f. each)  387 Vita-Vita pairs      tests   1548  LOD 3.75  signal 25.0
+  Four single contrasts (1 d.f. each)  1,471 pairs (one scan)   tests   5884  LOD 4.30  signal 28.0
+  Four single contrasts (1 d.f. each)  2,942 (both sexes)       tests  11768  LOD 4.59  signal 29.6
+  Four single contrasts (1 d.f. each)  11,768 (eight scans)     tests  47072  LOD 5.17  signal 32.7
+  Both sexes, sex-aware (18 d.f.)      1,471 pairs (one scan)   tests   1471  LOD 11.35  signal 47.1
+
+Table C. The smallest interaction found with 80% power, one sex at a time, 1471 pairs: DELTA in days (% of residual variance)
+  haplotype    Any interaction (9 d.f.)             | N  6438: F  78 (1.28%) M  95 (1.14%) | N 12500: F  56 (0.66%) M  68 (0.59%) | N 25000: F  40 (0.33%) M  48 (0.29%) | N 50000: F  28 (0.16%) M  34 (0.15%)
+  haplotype    Haplotype by haplotype (4 d.f.)      | N  6438: F  71 (1.05%) M  86 (0.94%) | N 12500: F  51 (0.54%) M  62 (0.48%) | N 25000: F  36 (0.27%) M  44 (0.24%) | N 50000: F  25 (0.14%) M  31 (0.12%)
+  haplotype    Four single contrasts (1 d.f. each)  | N  6438: F  66 (0.93%) M  81 (0.83%) | N 12500: F  48 (0.48%) M  58 (0.43%) | N 25000: F  34 (0.24%) M  41 (0.21%) | N 50000: F  24 (0.12%) M  29 (0.11%)
+  combination  Any interaction (9 d.f.)             | N  6438: F 104 (1.28%) M 127 (1.14%) | N 12500: F  75 (0.66%) M  91 (0.59%) | N 25000: F  53 (0.33%) M  64 (0.29%) | N 50000: F  37 (0.16%) M  45 (0.15%)
+  combination  Haplotype by haplotype (4 d.f.)      | N  6438: F 142 (2.37%) M 173 (2.12%) | N 12500: F 102 (1.22%) M 124 (1.09%) | N 25000: F  72 (0.61%) M  88 (0.54%) | N 50000: F  51 (0.30%) M  62 (0.27%)
+  combination  Four single contrasts (1 d.f. each)  | N  6438: F 201 (4.79%) M 246 (4.28%) | N 12500: F 144 (2.47%) M 176 (2.20%) | N 25000: F 102 (1.23%) M 125 (1.10%) | N 50000: F  72 (0.62%) M  88 (0.55%)
+  A list of 41 pairs fixed in advance, omnibus test, haplotype shape: | N  6438: F  67 M  81 | N 12500: F  48 M  58 | N 25000: F  34 M  41 | N 50000: F  24 M  29
+  The same with both sexes corrected for (2942 tests), omnibus, haplotype shape: | N  6438: F  80 M  98 | N 12500: F  57 M  70 | N 25000: F  41 M  49 | N 50000: F  29 M  35
+
+Table D. Power (%) for a haplotype interaction of DELTA days, omnibus test, 1471 pairs
+  female  N  6438:  20 d:   0.1 |  30 d:   0.4 |  40 d:   2.6 |  60 d:  30.6 |  80 d:  83.8 | 120 d: 100.0 | 
+  female  N 12500:  20 d:   0.3 |  30 d:   3.5 |  40 d:  20.8 |  60 d:  89.8 |  80 d: 100.0 | 120 d: 100.0 | 
+  female  N 25000:  20 d:   2.4 |  30 d:  28.7 |  40 d:  81.9 |  60 d: 100.0 |  80 d: 100.0 | 120 d: 100.0 | 
+  female  N 50000:  20 d:  20.9 |  30 d:  89.9 |  40 d: 100.0 |  60 d: 100.0 |  80 d: 100.0 | 120 d: 100.0 | 
+  male    N  6438:  20 d:   0.0 |  30 d:   0.1 |  40 d:   0.7 |  60 d:   9.7 |  80 d:  46.2 | 120 d:  99.1 | 
+  male    N 12500:  20 d:   0.1 |  30 d:   1.0 |  40 d:   6.1 |  60 d:  55.2 |  80 d:  96.8 | 120 d: 100.0 | 
+  male    N 25000:  20 d:   0.7 |  30 d:   9.0 |  40 d:  43.7 |  60 d:  98.9 |  80 d: 100.0 | 120 d: 100.0 | 
+  male    N 50000:  20 d:   6.2 |  30 d:  55.4 |  40 d:  96.9 |  60 d: 100.0 |  80 d: 100.0 | 120 d: 100.0 | 
+
+Table E. Pooling the sexes: the smallest haplotype interaction (DELTA, days, in the sex or sexes that have it) found with 80% power
+  N  6438  Same in both sexes         | pooled:   63 | by.sex:   76 | sex.aware:   67
+  N  6438  Females only               | pooled:  133 | by.sex:   80 | sex.aware:   86
+  N  6438  Males only                 | pooled:  119 | by.sex:   98 | sex.aware:  105
+  N  6438  Opposite in the two sexes  | pooled: 1107 | by.sex:   76 | sex.aware:   67
+  N 25000  Same in both sexes         | pooled:   32 | by.sex:   39 | sex.aware:   34
+  N 25000  Females only               | pooled:   67 | by.sex:   41 | sex.aware:   44
+  N 25000  Males only                 | pooled:   60 | by.sex:   49 | sex.aware:   53
+  N 25000  Opposite in the two sexes  | pooled:  561 | by.sex:   39 | sex.aware:   34
+  (NA: never found, whatever its size)
+
+Table G. If a published pair were real. Its LOD now (9 d.f., one sex) gives an estimate of its share of the variance, after the 9 / (2 ln 10)
+         that chance adds to every LOD is taken off. Power (%) if the true share is all, half or a quarter of that estimate:
+         in the mice still to come (25000 - 6438), as one of 41 listed pairs; and in a new scan of all 25000 mice (1471 pairs)
+  female  LOD 4.0 now, estimated share 0.31%: | true 100%: listed  77, scan  75 | true  50%: listed  26, scan  16 | true  25%: listed   6, scan   2
+  female  LOD 5.0 now, estimated share 0.46%: | true 100%: listed  97, scan  97 | true  50%: listed  53, scan  46 | true  25%: listed  14, scan   7
+  female  LOD 5.5 now, estimated share 0.54%: | true 100%: listed  99, scan  99 | true  50%: listed  66, scan  61 | true  25%: listed  19, scan  11
+  male    LOD 4.0 now, estimated share 0.28%: | true 100%: listed  77, scan  75 | true  50%: listed  26, scan  17 | true  25%: listed   6, scan   2
+  male    LOD 5.0 now, estimated share 0.41%: | true 100%: listed  97, scan  97 | true  50%: listed  53, scan  46 | true  25%: listed  14, scan   7
+  male    LOD 5.5 now, estimated share 0.48%: | true 100%: listed  99, scan  99 | true  50%: listed  66, scan  61 | true  25%: listed  19, scan  11
+
+Table H. Later survivorships: mice alive now, the spread of lifespan after the covariates, and the smallest haplotype interaction found with
+         80% power (omnibus test, 1471 pairs) now and with 25000 mice at the same survival
+  T42  female  mice 3037  residual SD 172.5 days  smallest now  78 days  with 25000:  40 days
+  T42  male    mice 3401  residual SD 222.8 days  smallest now  95 days  with 25000:  48 days
+  T365 female  mice 3011  residual SD 161.7 days  smallest now  74 days  with 25000:  37 days
+  T365 male    mice 3238  residual SD 197.2 days  smallest now  86 days  with 25000:  44 days
+  T740 female  mice 2487  residual SD 119.9 days  smallest now  60 days  with 25000:  30 days
+  T740 male    mice 2190  residual SD 121.9 days  smallest now  65 days  with 25000:  33 days
+  T905 female  mice 1471  residual SD  83.5 days  smallest now  55 days  with 25000:  28 days
+  T905 male    mice 1269  residual SD  86.9 days  smallest now  61 days  with 25000:  31 days
+
+Table F. Exploratory: the two sexes' published tests added together (sex-aware, 18 d.f.; 6 d.f. for pairs with VitaXa), per T-age
+  published T42  pairs 1471: mean chi-square / d.f. 1.009; P < 0.05 in 6.4%; pass Bonferroni 0; smallest P 0.0024 (x pairs = 1.00): Vita10a Soma4a, LOD 4.96 F + 3.62 M
+  published T365 pairs 1471: mean chi-square / d.f. 0.991; P < 0.05 in 5.5%; pass Bonferroni 0; smallest P 0.002 (x pairs = 1.00): Vita1d Vita18a, LOD 5.48 F + 3.25 M
+  published T740 pairs 1471: mean chi-square / d.f. 0.978; P < 0.05 in 4.7%; pass Bonferroni 0; smallest P 0.00026 (x pairs = 0.39): Vita11c Soma12b, LOD 7.05 F + 3.02 M
+  published T905 pairs 1471: mean chi-square / d.f. 0.994; P < 0.05 in 5.1%; pass Bonferroni 0; smallest P 0.00024 (x pairs = 0.35): Vita17a Soma13b, LOD 6.15 F + 3.98 M
+  control   T42  pairs 1169: mean chi-square / d.f. 1.040; P < 0.05 in 7.5%; pass Bonferroni 1; smallest P 3.3e-05 (x pairs = 0.04): Control3_27866207 Control5_24428320, LOD 6.87 F + 4.50 M
+  control   T365 pairs 1169: mean chi-square / d.f. 1.026; P < 0.05 in 6.6%; pass Bonferroni 0; smallest P 0.00026 (x pairs = 0.31): Control3_27866207 Control5_24428320, LOD 6.18 F + 3.89 M
+  control   T740 pairs 1169: mean chi-square / d.f. 1.006; P < 0.05 in 5.5%; pass Bonferroni 0; smallest P 0.00066 (x pairs = 0.77): Control13_46752517 Control16_29162023, LOD 7.73 F + 1.74 M
+  control   T905 pairs 1169: mean chi-square / d.f. 1.024; P < 0.05 in 5.4%; pass Bonferroni 0; smallest P 0.0017 (x pairs = 1.00): Control5_132081656 Control11_50406377, LOD 3.69 F + 5.12 M
+
+Table I. For scale: the main effect of each Vita and Soma locus at T42, as the spread of its four fitted genotype means (largest minus smallest, days;
+         additive model of tukey_interactions.R, averaged over the pairs a locus is in). These spreads are biased upward, the more so the smaller they are.
+  F Vita (29 loci): median 20, largest three Vita1b 45, Vita2b 44, Vita2a 44
+  F Soma (27 loci): median 16, largest three Soma2c 42, Soma11a 32, Soma2b 30
+  M Vita (29 loci): median 42, largest three Vita14a 60, Vita2a 57, Vita15b 55
+  M Soma (27 loci): median 24, largest three Soma6b 47, Soma10a 42, Soma4b 42
