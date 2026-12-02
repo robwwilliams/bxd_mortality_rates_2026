@@ -18,12 +18,14 @@
 #                 (a difference of differences). Interaction variance = DELTA^2 / 16.
 #   combination:  one of the 16 two-locus genotypes lives DELTA days longer or shorter than the two loci predict separately.
 #                 Interaction variance = 9 DELTA^2 / 256.
-# signal = mice x (interaction variance the test can see) / (residual variance)          the noncentrality of the F test
+# signal = mice x (interaction variance the test can see) / (residual variance)          the noncentrality of the F test: a pure number, not days
 # power  = Pr(F > its critical value at P = ALPHA / tests), from the noncentral F distribution
 # The tests (TESTS, step 2):
 #   omnibus    9 d.f.  any interaction among the 16 genotypes; Danny Arends's test (GxG_Mapping.R)
 #   haplotype  4 d.f.  maternal or paternal allele at locus 1 by maternal or paternal allele at locus 2, tested together
 #   single     1 d.f.  the same four contrasts tested one at a time, so four tests per pair
+#   anchored   3 d.f.  for a scan from one anchor locus: one allele contrast at the anchor, named in advance (say paternal D against H),
+#                      by the four genotypes of the partner
 # Writes, under OUTPUT.DIR: power_tables.txt, Fig1 to Fig5 (.svg) and power_run_info.txt. PNG previews: tools/svg2png.py
 #
 
@@ -39,10 +41,13 @@ TARGET.POWER <- 0.8
 PAIRS.IN.SCAN <- 1471                                                      # pairs of the 59 Vita and Soma loci on different chromosomes (one scan)
 LISTED.PAIRS <- 41                                                         # a list fixed in advance; 41 is the published T42 Vita-Vita list
 MICE.PLANNED <- 25000                                                      # Rob: "When we have typed 25000 UM-HET3"
+ANCHOR.PARTNERS <- c(25, 10, 1)                                            # partners tested against one anchor locus: the other Vita loci off its chromosome
+                                                                           # (25 for Vita1a), a short list, and one partner named in advance
 MICE.SHOWN <- c(6438, 12500, 25000, 50000)                                 # total mice genotyped, both sexes: the lines of Fig. 1 and the tables
 DELTA.SHOWN <- c(20, 30, 40, 60, 80, 120)                                  # days: the lines of Fig. 2
 DELTA.GRID <- seq(0, 160, by = 1)                                          # days: the x axis of Figs. 1 and 5
-SHARES.SHOWN <- c(0.1, 0.5, 1, 2)                                          # % of residual variance: the top axis of Fig. 1
+SHARES.SHOWN <- c(0.1, 0.5, 1, 2, 3, 4, 5)                                 # % of residual variance: the labeled ticks of the top axis of Fig. 1
+SHARES.MINOR <- c(0.05, seq(0.2, 0.9, by = 0.1), seq(1.5, 5.5, by = 0.5))   # its small ticks: the axis is a square-root scale
 
 # ---- Step 1. The mice: how many, and the spread of lifespan after the covariates -------------------------------------------------------
 mice <- read.table(MICE.FILE, header = TRUE, sep = "\t")
@@ -64,10 +69,13 @@ mice.now.total <- design["pooled", "mice.now"]                               # i
 SHAPES <- data.frame(shape = c("haplotype", "combination"), variance.per.delta2 = c(1 / 16, 9 / 256))
 # test.df: degrees of freedom. tests.per.pair: tests made for each pair of loci. seen.<shape>: the share of that shape's interaction
 # variance that one test can see. carrying.<shape>: how many of a pair's tests carry that share.
-TESTS <- data.frame(test = c("omnibus", "haplotype", "single"), test.df = c(9, 4, 1), tests.per.pair = c(1, 1, 4),
-                    seen.haplotype = c(1, 1, 1), seen.combination = c(1, 4 / 9, 1 / 9),
-                    carrying.haplotype = c(1, 1, 1), carrying.combination = c(1, 1, 4))
-TEST.LABELS <- c(omnibus = "Any interaction (9 d.f.)", haplotype = "Haplotype by haplotype (4 d.f.)", single = "Four single contrasts (1 d.f. each)")
+TESTS <- data.frame(test = c("omnibus", "haplotype", "single", "anchored"), test.df = c(9, 4, 1, 3), tests.per.pair = c(1, 1, 4, 1),
+                    seen.haplotype = c(1, 1, 1, 1), seen.combination = c(1, 4 / 9, 1 / 9, 1 / 3),
+                    carrying.haplotype = c(1, 1, 1, 1), carrying.combination = c(1, 1, 4, 1))
+TEST.LABELS <- c(omnibus = "Any interaction (9 d.f.)", haplotype = "Haplotype by haplotype (4 d.f.)", single = "Four single contrasts (1 d.f. each)",
+                 anchored = "One named allele contrast at the anchor by partner genotype (3 d.f.)")
+SCAN.TESTS <- c("omnibus", "haplotype", "single")                           # the tests of a scan of all pairs (Tables B and C, Fig. 4)
+ANCHOR.TESTS <- c("omnibus", "anchored")                                    # the tests of a scan anchored on one locus (Table J)
 
 # ---- Step 3. Power ----------------------------------------------------------------------------------------------------------------------
 # The power of one F test. signal: noncentrality; test.df: its degrees of freedom; mice.tested: mice in the model; tests: the size of the
@@ -129,9 +137,10 @@ cat("Table A. The mice alive at T", T.AGE, " and the spread of lifespan after si
 for(group in design$group) cat(sprintf("  %-7s mice %5d (%.1f%%)  residual SD %.1f days  coefficients without the interaction %d\n", group, design[group, "mice.now"],
                                        100 * design[group, "share.of.mice"], design[group, "residual.sd"], design[group, "model.coefficients"]))
 cat("\nTable B. Thresholds: the LOD a test must reach (P = ", ALPHA, " / tests, on its own d.f.) and the signal needed for ", 100 * TARGET.POWER, "% power\n", sep = "")
+cat("         (signal: mice x share of the variance the test can see; a pure number, not days. Tables C to E and H give the days.)\n")
 families <- c(`a list of 41 pairs` = LISTED.PAIRS, `387 Vita-Vita pairs` = 387, `1,471 pairs (one scan)` = PAIRS.IN.SCAN,
               `2,942 (both sexes)` = 2 * PAIRS.IN.SCAN, `11,768 (eight scans)` = 8 * PAIRS.IN.SCAN)
-for(row in seq_len(nrow(TESTS))) for(family in names(families)){
+for(row in match(SCAN.TESTS, TESTS$test)) for(family in names(families)){
   tests <- families[[family]] * TESTS$tests.per.pair[row]
   cat(sprintf("  %-36s %-24s tests %6d  LOD %.2f  signal %.1f\n", TEST.LABELS[TESTS$test[row]], family, tests,
               qchisq(ALPHA / tests, TESTS$test.df[row], lower.tail = FALSE) * LOD.PER.CHISQ, signalNeeded(TESTS$test.df[row], tests)))
@@ -140,7 +149,7 @@ cat(sprintf("  %-36s %-24s tests %6d  LOD %.2f  signal %.1f\n", "Both sexes, sex
             qchisq(ALPHA / PAIRS.IN.SCAN, 18, lower.tail = FALSE) * LOD.PER.CHISQ, signalNeeded(18, PAIRS.IN.SCAN)))
 
 cat("\nTable C. The smallest interaction found with ", 100 * TARGET.POWER, "% power, one sex at a time, ", PAIRS.IN.SCAN, " pairs: DELTA in days (% of residual variance)\n", sep = "")
-for(shape in SHAPES$shape) for(test in TESTS$test){
+for(shape in SHAPES$shape) for(test in SCAN.TESTS){
   cat(sprintf("  %-12s %-36s", shape, TEST.LABELS[test]))
   for(total.mice in MICE.SHOWN) cat(sprintf(" | N %5d: F %3.0f (%.2f%%) M %3.0f (%.2f%%)", total.mice,
         smallestDelta(shape, test, "female", total.mice), shareOfDelta(shape, "female", smallestDelta(shape, test, "female", total.mice)),
@@ -185,6 +194,16 @@ for(group in c("female", "male")) for(LOD.now in c(4, 5, 5.5)){
   cat("\n")
 }
 
+cat("\nTable J. A scan anchored on one locus. Rob, 2 December 2026: \"we would love to use this anchor point AND epistasis to highlight functional pairs\".\n")
+cat("         The smallest interaction (DELTA, days) found with ", 100 * TARGET.POWER, "% power when the anchor is tested against 25, 10 or 1 partners: now, with ", MICE.PLANNED,
+    " mice,\n         and in the ", MICE.PLANNED - mice.now.total, " mice still to come (an independent test)\n", sep = "")
+for(shape in SHAPES$shape) for(test in ANCHOR.TESTS) for(partners in ANCHOR.PARTNERS){
+  cat(sprintf("  %-12s %-68s partners %2d (LOD %.2f):", shape, TEST.LABELS[test], partners,
+              qchisq(ALPHA / partners, TESTS$test.df[TESTS$test == test], lower.tail = FALSE) * LOD.PER.CHISQ))
+  for(total.mice in c(mice.now.total, MICE.PLANNED, MICE.PLANNED - mice.now.total))
+    cat(sprintf(" | N %5d: F %3.0f M %3.0f", total.mice, smallestDelta(shape, test, "female", total.mice, partners), smallestDelta(shape, test, "male", total.mice, partners)))
+  cat("\n")
+}
 cat("\nTable H. Later survivorships: mice alive now, the spread of lifespan after the covariates, and the smallest haplotype interaction found with\n")
 cat("         ", 100 * TARGET.POWER, "% power (omnibus test, ", PAIRS.IN.SCAN, " pairs) now and with ", MICE.PLANNED, " mice at the same survival\n", sep = "")
 all.mice <- read.table(MICE.FILE, header = TRUE, sep = "\t")
@@ -230,6 +249,8 @@ miceAxis <- function(){
 SEX.LABELS <- c(female = "Females", male = "Males")
 sexNote <- function(group) sprintf("%s (s.d. %.0f days)", SEX.LABELS[group], design[group, "residual.sd"])
 DELTA.LABEL <- "Interaction, difference of differences (days)"
+daysAxis <- function(side){ axis(side, at = seq(0, 150, 50)); axis(side, at = seq(0, 160, 10), labels = FALSE, tcl = -0.15) }   # small ticks every 10 days
+daysOfShares <- function(shares, group) sqrt(shares / 100 * 16) * design[group, "residual.sd"]       # a share of variance (%) as a haplotype interaction (days)
 
 # ---- Step 7. Figures 1 to 4: one sex at a time ---------------------------------------------------------------------------------------------
 # Fig. 1: power against the size of the interaction, one line per number of mice
@@ -237,8 +258,9 @@ openFigure("Fig1_Power_by_effect_size", 7, 3.7, matrix(1:2, 1))
 par(mar = c(3.8, 4.2, 3.4, 2))
 for(group in c("female", "male")){
   plot(NA, xlim = range(DELTA.GRID), ylim = c(0, 100), xlab = DELTA.LABEL, ylab = "Power (%)", axes = FALSE)
-  axis(1); powerAxis(); box()
-  axis(3, at = sqrt(SHARES.SHOWN / 100 * 16) * design[group, "residual.sd"], labels = SHARES.SHOWN, mgp = c(2.3, 0.4, 0))
+  daysAxis(1); powerAxis(); box()
+  shown <- SHARES.SHOWN[daysOfShares(SHARES.SHOWN, group) <= max(DELTA.GRID)]; minor <- SHARES.MINOR[daysOfShares(SHARES.MINOR, group) <= max(DELTA.GRID)]
+  axis(3, at = daysOfShares(shown, group), labels = shown, mgp = c(2.3, 0.4, 0)); axis(3, at = daysOfShares(minor, group), labels = FALSE, tcl = -0.15)
   mtext("Share of variance (%)", side = 3, line = 1.7, cex = 0.75)
   for(shown in seq_along(MICE.SHOWN)) lines(DELTA.GRID, 100 * powerOfDesign("haplotype", "omnibus", group, MICE.SHOWN[shown], DELTA.GRID), col = LINE.GRAYS[shown], lwd = 1.8)
   legend("bottomright", legend = ifelse(MICE.SHOWN == mice.now.total, paste(thousands(MICE.SHOWN), "(now)"), thousands(MICE.SHOWN)), col = LINE.GRAYS, lwd = 1.8,
@@ -269,7 +291,7 @@ for(group in c("female", "male")){
   image(surface.log2.mice, surface.delta, pmin(surface, 99.999), breaks = POWER.STEPS, col = SURFACE.COLORS(length(POWER.STEPS) - 1), useRaster = TRUE, add = TRUE)
   contour(surface.log2.mice, surface.delta, surface, levels = CONTOURS, labels = paste0(CONTOURS, "%"), add = TRUE, col = INK, lwd = c(0.6, 0.6, 1.8, 0.6),
           labcex = 0.72, method = "flattest", vfont = NULL)
-  axis(2); miceAxis(); box()
+  daysAxis(2); miceAxis(); box()
   panelNote(sexNote(group)); panelLetter(c(female = "a", male = "b")[group])
 }
 invisible(dev.off())
@@ -283,18 +305,18 @@ for(shape in SHAPES$shape) for(group in c("female", "male")){
   panel <- panel + 1
   plot(NA, xlim = log2(range(MICE.TICKS)), ylim = log2(range(DELTA.TICKS)), xlab = "Mice genotyped, both sexes", ylab = "Smallest interaction found (days)", axes = FALSE)
   axis(2, at = log2(DELTA.TICKS), labels = DELTA.TICKS); abline(h = log2(DELTA.TICKS), col = GRID, lwd = 0.6); miceAxis(); box()
-  for(test in TESTS$test) lines(log2(MICE.GRID), log2(sapply(MICE.GRID, function(total.mice) smallestDelta(shape, test, group, total.mice))), col = TEST.COLORS[test], lwd = 1.8)
+  for(test in SCAN.TESTS) lines(log2(MICE.GRID), log2(sapply(MICE.GRID, function(total.mice) smallestDelta(shape, test, group, total.mice))), col = TEST.COLORS[test], lwd = 1.8)
   lines(log2(MICE.GRID), log2(sapply(MICE.GRID, function(total.mice) smallestDelta(shape, "omnibus", group, total.mice, LISTED.PAIRS))), col = TEST.COLORS["listed"], lwd = 1.8, lty = 2)
   panelNote(paste0(SEX.LABELS[group], ", ", SHAPE.LABELS[shape])); panelLetter(letters[panel])
 }
-keyStrip(); legend("center", legend = c(TEST.LABELS, sprintf("Any interaction (9 d.f.), %d listed pairs", LISTED.PAIRS)), col = TEST.COLORS, lwd = 1.8, lty = c(1, 1, 1, 2), bty = "n", ncol = 2)
+keyStrip(); legend("center", legend = c(TEST.LABELS[SCAN.TESTS], sprintf("Any interaction (9 d.f.), %d listed pairs", LISTED.PAIRS)), col = TEST.COLORS, lwd = 1.8, lty = c(1, 1, 1, 2), bty = "n", ncol = 2)
 invisible(dev.off())
 
 # ---- Step 8. Figure 5: pooling the sexes ----------------------------------------------------------------------------------------------------
 openFigure("Fig5_Pooling_the_sexes", 7, 6.9, rbind(1:2, 3:4, 5), c(1, 1, 0.16))
 for(row in seq_len(nrow(SCENARIOS))){
   plot(NA, xlim = range(DELTA.GRID), ylim = c(0, 100), xlab = DELTA.LABEL, ylab = "Power (%)", axes = FALSE)
-  axis(1); powerAxis(); box()
+  daysAxis(1); powerAxis(); box()
   for(analysis in names(ANALYSES)){
     lines(DELTA.GRID, 100 * ANALYSES[[analysis]](mice.now.total, SCENARIOS$female[row] * DELTA.GRID, SCENARIOS$male[row] * DELTA.GRID), col = ANALYSIS.COLORS[analysis], lwd = 1.4, lty = 2)
     lines(DELTA.GRID, 100 * ANALYSES[[analysis]](MICE.PLANNED, SCENARIOS$female[row] * DELTA.GRID, SCENARIOS$male[row] * DELTA.GRID), col = ANALYSIS.COLORS[analysis], lwd = 1.8)

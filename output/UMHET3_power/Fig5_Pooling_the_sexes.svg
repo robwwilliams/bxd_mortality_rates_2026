@@ -46,6 +46,24 @@
 <text x='103.19' y='204.08' text-anchor='middle' style='font-size: 9.00px;fill: #52514E; font-family: "Arial";'>50</text>
 <text x='161.01' y='204.08' text-anchor='middle' style='font-size: 9.00px;fill: #52514E; font-family: "Arial";'>100</text>
 <text x='218.83' y='204.08' text-anchor='middle' style='font-size: 9.00px;fill: #52514E; font-family: "Arial";'>150</text>
+<line x1='45.36' y1='188.96' x2='230.40' y2='188.96' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='45.36' y1='188.96' x2='45.36' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='56.92' y1='188.96' x2='56.92' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='68.49' y1='188.96' x2='68.49' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='80.05' y1='188.96' x2='80.05' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='91.62' y1='188.96' x2='91.62' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='103.19' y1='188.96' x2='103.19' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='114.75' y1='188.96' x2='114.75' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='126.31' y1='188.96' x2='126.31' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='137.88' y1='188.96' x2='137.88' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='149.44' y1='188.96' x2='149.44' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='161.01' y1='188.96' x2='161.01' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='172.57' y1='188.96' x2='172.57' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='184.14' y1='188.96' x2='184.14' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='195.70' y1='188.96' x2='195.70' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='207.27' y1='188.96' x2='207.27' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='218.83' y1='188.96' x2='218.83' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='230.40' y1='188.96' x2='230.40' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
 <line x1='45.36' y1='188.96' x2='45.36' y2='23.76' style='stroke-width: 0.75; stroke: #52514E;' />
 <line x1='45.36' y1='188.96' x2='42.12' y2='188.96' style='stroke-width: 0.75; stroke: #52514E;' />
 <line x1='45.36' y1='155.92' x2='42.12' y2='155.92' style='stroke-width: 0.75; stroke: #52514E;' />
@@ -114,6 +132,24 @@
 <text x='355.19' y='204.08' text-anchor='middle' style='font-size: 9.00px;fill: #52514E; font-family: "Arial";'>50</text>
 <text x='413.01' y='204.08' text-anchor='middle' style='font-size: 9.00px;fill: #52514E; font-family: "Arial";'>100</text>
 <text x='470.83' y='204.08' text-anchor='middle' style='font-size: 9.00px;fill: #52514E; font-family: "Arial";'>150</text>
+<line x1='297.36' y1='188.96' x2='482.40' y2='188.96' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='297.36' y1='188.96' x2='297.36' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='308.93' y1='188.96' x2='308.93' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='320.49' y1='188.96' x2='320.49' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='332.06' y1='188.96' x2='332.06' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='343.62' y1='188.96' x2='343.62' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='355.19' y1='188.96' x2='355.19' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='366.75' y1='188.96' x2='366.75' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='378.31' y1='188.96' x2='378.31' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='389.88' y1='188.96' x2='389.88' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='401.44' y1='188.96' x2='401.44' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='413.01' y1='188.96' x2='413.01' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='424.57' y1='188.96' x2='424.57' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='436.14' y1='188.96' x2='436.14' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='447.70' y1='188.96' x2='447.70' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='459.27' y1='188.96' x2='459.27' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='470.83' y1='188.96' x2='470.83' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='482.40' y1='188.96' x2='482.40' y2='190.58' style='stroke-width: 0.75; stroke: #52514E;' />
 <line x1='297.36' y1='188.96' x2='297.36' y2='23.76' style='stroke-width: 0.75; stroke: #52514E;' />
 <line x1='297.36' y1='188.96' x2='294.12' y2='188.96' style='stroke-width: 0.75; stroke: #52514E;' />
 <line x1='297.36' y1='155.92' x2='294.12' y2='155.92' style='stroke-width: 0.75; stroke: #52514E;' />
@@ -177,6 +213,24 @@
 <text x='103.19' y='434.08' text-anchor='middle' style='font-size: 9.00px;fill: #52514E; font-family: "Arial";'>50</text>
 <text x='161.01' y='434.08' text-anchor='middle' style='font-size: 9.00px;fill: #52514E; font-family: "Arial";'>100</text>
 <text x='218.83' y='434.08' text-anchor='middle' style='font-size: 9.00px;fill: #52514E; font-family: "Arial";'>150</text>
+<line x1='45.36' y1='418.96' x2='230.40' y2='418.96' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='45.36' y1='418.96' x2='45.36' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='56.92' y1='418.96' x2='56.92' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='68.49' y1='418.96' x2='68.49' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='80.05' y1='418.96' x2='80.05' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='91.62' y1='418.96' x2='91.62' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='103.19' y1='418.96' x2='103.19' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='114.75' y1='418.96' x2='114.75' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='126.31' y1='418.96' x2='126.31' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='137.88' y1='418.96' x2='137.88' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='149.44' y1='418.96' x2='149.44' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='161.01' y1='418.96' x2='161.01' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='172.57' y1='418.96' x2='172.57' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='184.14' y1='418.96' x2='184.14' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='195.70' y1='418.96' x2='195.70' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='207.27' y1='418.96' x2='207.27' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='218.83' y1='418.96' x2='218.83' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='230.40' y1='418.96' x2='230.40' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
 <line x1='45.36' y1='418.96' x2='45.36' y2='253.76' style='stroke-width: 0.75; stroke: #52514E;' />
 <line x1='45.36' y1='418.96' x2='42.12' y2='418.96' style='stroke-width: 0.75; stroke: #52514E;' />
 <line x1='45.36' y1='385.92' x2='42.12' y2='385.92' style='stroke-width: 0.75; stroke: #52514E;' />
@@ -240,6 +294,24 @@
 <text x='355.19' y='434.08' text-anchor='middle' style='font-size: 9.00px;fill: #52514E; font-family: "Arial";'>50</text>
 <text x='413.01' y='434.08' text-anchor='middle' style='font-size: 9.00px;fill: #52514E; font-family: "Arial";'>100</text>
 <text x='470.83' y='434.08' text-anchor='middle' style='font-size: 9.00px;fill: #52514E; font-family: "Arial";'>150</text>
+<line x1='297.36' y1='418.96' x2='482.40' y2='418.96' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='297.36' y1='418.96' x2='297.36' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='308.93' y1='418.96' x2='308.93' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='320.49' y1='418.96' x2='320.49' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='332.06' y1='418.96' x2='332.06' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='343.62' y1='418.96' x2='343.62' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='355.19' y1='418.96' x2='355.19' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='366.75' y1='418.96' x2='366.75' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='378.31' y1='418.96' x2='378.31' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='389.88' y1='418.96' x2='389.88' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='401.44' y1='418.96' x2='401.44' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='413.01' y1='418.96' x2='413.01' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='424.57' y1='418.96' x2='424.57' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='436.14' y1='418.96' x2='436.14' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='447.70' y1='418.96' x2='447.70' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='459.27' y1='418.96' x2='459.27' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='470.83' y1='418.96' x2='470.83' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
+<line x1='482.40' y1='418.96' x2='482.40' y2='420.58' style='stroke-width: 0.75; stroke: #52514E;' />
 <line x1='297.36' y1='418.96' x2='297.36' y2='253.76' style='stroke-width: 0.75; stroke: #52514E;' />
 <line x1='297.36' y1='418.96' x2='294.12' y2='418.96' style='stroke-width: 0.75; stroke: #52514E;' />
 <line x1='297.36' y1='385.92' x2='294.12' y2='385.92' style='stroke-width: 0.75; stroke: #52514E;' />

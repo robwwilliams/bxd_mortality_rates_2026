@@ -1,4 +1,4 @@
-Run: 2026-12-02 02:51 CST on METISM5M.local - R version 4.6.1 (2026-06-24)
+Run: 2026-12-02 03:25 CST on METISM5M.local - R version 4.6.1 (2026-06-24)
 Settings: T.AGE 42 ALPHA 0.05 TARGET.POWER 0.8 PAIRS.IN.SCAN 1471 LISTED.PAIRS 41 MICE.PLANNED 25000
 Inputs (md5): UMHET3/inputs/tukey_mice.txt b1a6f8dbde13289fb098bae2e6afc789; output/UMHET3_tukey/tukey_results.txt e8284022bb8fa1b0c311204e303b1791
-Code (md5): UMHET3/epistasis_power.R f785ec0501f9765f5f5aedf4bcb39484
+Code (md5): UMHET3/epistasis_power.R ee8475f5bb5202267941373b4bc9e731

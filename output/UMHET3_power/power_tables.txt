@@ -6,6 +6,7 @@ Table A. The mice alive at T42 and the spread of lifespan after site, cohort and
   pooled  mice  6438 (100.0%)  residual SD 201.7 days  coefficients without the interaction 19
 
 Table B. Thresholds: the LOD a test must reach (P = 0.05 / tests, on its own d.f.) and the signal needed for 80% power
+         (signal: mice x share of the variance the test can see; a pure number, not days. Tables C to E and H give the days.)
   Any interaction (9 d.f.)             a list of 41 pairs       tests     41  LOD 5.94  signal 28.2
   Any interaction (9 d.f.)             387 Vita-Vita pairs      tests    387  LOD 7.18  signal 34.9
   Any interaction (9 d.f.)             1,471 pairs (one scan)   tests   1471  LOD 7.90  signal 38.7
@@ -63,6 +64,22 @@ Table G. If a published pair were real. Its LOD now (9 d.f., one sex) gives an e
   male    LOD 4.0 now, estimated share 0.28%: | true 100%: listed  77, scan  75 | true  50%: listed  26, scan  17 | true  25%: listed   6, scan   2
   male    LOD 5.0 now, estimated share 0.41%: | true 100%: listed  97, scan  97 | true  50%: listed  53, scan  46 | true  25%: listed  14, scan   7
   male    LOD 5.5 now, estimated share 0.48%: | true 100%: listed  99, scan  99 | true  50%: listed  66, scan  61 | true  25%: listed  19, scan  11
+
+Table J. A scan anchored on one locus. Rob, 2 December 2026: "we would love to use this anchor point AND epistasis to highlight functional pairs".
+         The smallest interaction (DELTA, days) found with 80% power when the anchor is tested against 25, 10 or 1 partners: now, with 25000 mice,
+         and in the 18562 mice still to come (an independent test)
+  haplotype    Any interaction (9 d.f.)                                             partners 25 (LOD 5.66): | N  6438: F  65 M  79 | N 25000: F  33 M  40 | N 18562: F  38 M  47
+  haplotype    Any interaction (9 d.f.)                                             partners 10 (LOD 5.12): | N  6438: F  61 M  75 | N 25000: F  31 M  38 | N 18562: F  36 M  44
+  haplotype    Any interaction (9 d.f.)                                             partners  1 (LOD 3.67): | N  6438: F  50 M  61 | N 25000: F  25 M  31 | N 18562: F  29 M  36
+  haplotype    One named allele contrast at the anchor by partner genotype (3 d.f.) partners 25 (LOD 3.21): | N  6438: F  56 M  68 | N 25000: F  28 M  34 | N 18562: F  33 M  40
+  haplotype    One named allele contrast at the anchor by partner genotype (3 d.f.) partners 10 (LOD 2.79): | N  6438: F  52 M  64 | N 25000: F  26 M  32 | N 18562: F  31 M  37
+  haplotype    One named allele contrast at the anchor by partner genotype (3 d.f.) partners  1 (LOD 1.70): | N  6438: F  41 M  50 | N 25000: F  21 M  26 | N 18562: F  24 M  30
+  combination  Any interaction (9 d.f.)                                             partners 25 (LOD 5.66): | N  6438: F  86 M 105 | N 25000: F  44 M  53 | N 18562: F  51 M  62
+  combination  Any interaction (9 d.f.)                                             partners 10 (LOD 5.12): | N  6438: F  81 M  99 | N 25000: F  41 M  50 | N 18562: F  48 M  58
+  combination  Any interaction (9 d.f.)                                             partners  1 (LOD 3.67): | N  6438: F  66 M  81 | N 25000: F  34 M  41 | N 18562: F  39 M  47
+  combination  One named allele contrast at the anchor by partner genotype (3 d.f.) partners 25 (LOD 3.21): | N  6438: F 129 M 157 | N 25000: F  65 M  80 | N 18562: F  76 M  92
+  combination  One named allele contrast at the anchor by partner genotype (3 d.f.) partners 10 (LOD 2.79): | N  6438: F 120 M 147 | N 25000: F  61 M  75 | N 18562: F  71 M  87
+  combination  One named allele contrast at the anchor by partner genotype (3 d.f.) partners  1 (LOD 1.70): | N  6438: F  96 M 117 | N 25000: F  48 M  59 | N 18562: F  56 M  69
 
 Table H. Later survivorships: mice alive now, the spread of lifespan after the covariates, and the smallest haplotype interaction found with
          80% power (omnibus test, 1471 pairs) now and with 25000 mice at the same survival
