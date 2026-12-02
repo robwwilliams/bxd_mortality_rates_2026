@@ -164,8 +164,8 @@ Rscript UMHET3/Figures_Part3.R             # Figs 9-11
   - fits of mortality level and MRDT by Vita1a and Vita1b genotype, by sex, and by site and cohort;
   - Figs 9–11;
   - the pairwise interaction tests of Arends et al. 2026 on their own degrees of freedom, with Tukey's 1 d.f. test, control markers and permutations (`tukey_inputs.R`, `tukey_interactions.R`; inputs in `UMHET3/inputs/`).
-  - power to detect an interaction between two loci, against the number of mice and the size of the interaction (`epistasis_power.R`; report in `notes/Report_UMHET3_Epistasis_Power_02Dec2026_v2`).
-  - the same interaction test with the sexes pooled, with control markers and permutations (`pooled_interactions.R`); one anchor locus against the other Vita loci (`anchor_pairs.R`); and bins of Vita loci for a focused pair scan, nominated from main effects (`nominate_bins.R`, which reads Supplementary Tables 9 and 13 from `data/local/`). All exploratory.
+  - power to detect an interaction between two loci, against the number of mice and the size of the interaction (`epistasis_power.R`; report in `notes/Report_UMHET3_Epistasis_Power_02Dec2026_v3`).
+  - the same interaction test with the sexes pooled, with control markers and permutations (`pooled_interactions.R`); one anchor locus against the other Vita loci (`anchor_pairs.R`); and bins of Vita loci for a focused pair scan, nominated from main effects as expected with 25,000 mice (`nominate_bins.R`, which reads Supplementary Tables 1, 9 and 13 from `data/local/`). All exploratory.
 - [data/corrected/](./data/corrected/) holds our corrections to tables in `data/original/` (which stay as received), with the recorded values kept alongside.
 - [data/umhet3/](./data/umhet3/) holds the clean copy of Arends et al. Supplementary Table 2, with a README on its columns and on the genotype problem.
 - [tools/](./tools/) holds `svg2png.py`, `build_report.py` (Markdown note to HTML, Word, PDF and ZIP), `html2pdf.swift` and `pdftext.swift` (PDFs with macOS's own WebKit and PDFKit), and `digitize_km.py` (survival curves read from published figures).
