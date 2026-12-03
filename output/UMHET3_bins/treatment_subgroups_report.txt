@@ -1,0 +1,103 @@
+Vita loci in the two treatment subgroups of the published UM-HET3 mice: controls, and mice given a drug with no effect of its own (exploratory).
+No mouse here had rapamycin or any other effective drug. Each locus is taken at the T-age of its largest LOD in that sex.
+agreement: correlation of the four genotype effects between the subgroups. by treatment: the locus-by-treatment test (3 d.f.). +: enters this sex by the LOD rule.
+
+females (181 to 1426 controls, 249 to 1609 treated)
+   Vita1a  + T590  LOD all  3.35 | controls  0.60 (P 0.4349) | treated  1.29 (P 0.1167) | agreement  0.48 | by treatment  0.93 (P 0.2366)
+   Vita1b  + T770  LOD all  4.55 | controls  1.00 (P 0.2094) | treated  4.04 (P 0.0004) | agreement  0.48 | by treatment  2.69 (P 0.0064)
+   Vita1c    T905  LOD all  2.10 | controls  1.02 (P 0.2053) | treated  1.33 (P 0.1111) | agreement  0.65 | by treatment  0.32 (P 0.6895)
+   Vita1d    T965  LOD all  1.58 | controls  1.55 (P 0.0741) | treated  0.84 (P 0.2846) | agreement  0.38 | by treatment  0.73 (P 0.3444)
+   Vita2a  + T65   LOD all  4.96 | controls  2.12 (P 0.0215) | treated  4.61 (P 0.0001) | agreement  0.52 | by treatment  1.49 (P 0.0782)
+   Vita2b  + T545  LOD all  6.57 | controls  3.66 (P 0.0008) | treated  4.34 (P 0.0002) | agreement  0.86 | by treatment  0.86 (P 0.2673)
+   Vita2c  + T545  LOD all  8.13 | controls  4.19 (P 0.0003) | treated  4.57 (P 0.0001) | agreement  0.97 | by treatment  0.19 (P 0.8331)
+   Vita3a    T560  LOD all  2.73 | controls  3.07 (P 0.0029) | treated  1.27 (P 0.1229) | agreement  0.48 | by treatment  1.52 (P 0.0732)
+   Vita4a    T530  LOD all  1.97 | controls  1.16 (P 0.1513) | treated  1.26 (P 0.1252) | agreement  0.76 | by treatment  0.23 (P 0.7905)
+   Vita4b    T920  LOD all  1.69 | controls  2.56 (P 0.0091) | treated  0.35 (P 0.6605) | agreement  0.60 | by treatment  1.29 (P 0.1189)
+   Vita5a    T665  LOD all  1.16 | controls  0.96 (P 0.2252) | treated  0.63 (P 0.4124) | agreement  0.69 | by treatment  0.17 (P 0.8582)
+   Vita6a    T680  LOD all  1.45 | controls  1.63 (P 0.0596) | treated  0.39 (P 0.6213) | agreement  0.82 | by treatment  0.61 (P 0.4274)
+   Vita6b    T980  LOD all  1.04 | controls  0.41 (P 0.6051) | treated  1.44 (P 0.0912) | agreement  0.52 | by treatment  0.54 (P 0.4873)
+   Vita9a  + T170  LOD all  5.71 | controls  4.28 (P 0.0002) | treated  1.67 (P 0.0541) | agreement  0.73 | by treatment  0.88 (P 0.2571)
+   Vita9b  + T1040 LOD all  4.12 | controls  2.05 (P 0.0298) | treated  2.51 (P 0.0114) | agreement  1.00 | by treatment  0.12 (P 0.9069)
+   Vita9c  + T1070 LOD all  3.15 | controls  1.15 (P 0.1775) | treated  3.24 (P 0.0027) | agreement  0.88 | by treatment  0.45 (P 0.5785)
+   Vita10a   T620  LOD all  1.27 | controls  0.36 (P 0.6488) | treated  2.34 (P 0.0135) | agreement  0.22 | by treatment  0.94 (P 0.2322)
+   Vita11a   T980  LOD all  2.53 | controls  0.94 (P 0.2394) | treated  1.47 (P 0.0849) | agreement  0.87 | by treatment  0.17 (P 0.8581)
+   Vita11b + T1040 LOD all  4.07 | controls  3.07 (P 0.0037) | treated  1.68 (P 0.0599) | agreement  0.97 | by treatment  0.45 (P 0.5690)
+   Vita11c   T1055 LOD all  2.25 | controls  2.44 (P 0.0141) | treated  1.35 (P 0.1149) | agreement  0.85 | by treatment  0.53 (P 0.5047)
+   Vita12a + T635  LOD all  3.02 | controls  1.55 (P 0.0690) | treated  1.75 (P 0.0461) | agreement  0.87 | by treatment  0.33 (P 0.6820)
+   Vita13a   T1040 LOD all  2.41 | controls  0.76 (P 0.3449) | treated  2.30 (P 0.0174) | agreement  0.84 | by treatment  0.25 (P 0.7692)
+   Vita14a   T860  LOD all  2.52 | controls  1.24 (P 0.1312) | treated  1.04 (P 0.1942) | agreement  0.98 | by treatment  0.29 (P 0.7196)
+   Vita14b   T860  LOD all  1.82 | controls  0.67 (P 0.3841) | treated  1.01 (P 0.2049) | agreement  0.78 | by treatment  0.12 (P 0.9086)
+   Vita15a   T875  LOD all  2.76 | controls  0.81 (P 0.2979) | treated  4.25 (P 0.0002) | agreement  0.20 | by treatment  1.71 (P 0.0507)
+   Vita15b   T830  LOD all  1.62 | controls  0.29 (P 0.7236) | treated  2.31 (P 0.0148) | agreement  0.12 | by treatment  0.73 (P 0.3415)
+   Vita17a   T605  LOD all  1.78 | controls  1.02 (P 0.2004) | treated  1.27 (P 0.1222) | agreement  0.64 | by treatment  0.40 (P 0.6103)
+   Vita18a   T665  LOD all  2.78 | controls  0.97 (P 0.2173) | treated  2.28 (P 0.0154) | agreement  0.85 | by treatment  0.24 (P 0.7828)
+   Of the 10 loci that enter: P < 0.05 in both subgroups for 4, in one for 5, in neither for 1. Agreement above 0 for 10 of them (median 0.87).
+   By treatment: P < 0.05 for 1 of 28 loci (chance: 1.4); smallest P 0.0064 (Vita1b), 0.18 after Bonferroni over the 28 loci.
+
+males (164 to 1628 controls, 169 to 1773 treated)
+   Vita1a  + T815  LOD all  4.84 | controls  0.63 (P 0.4135) | treated  4.10 (P 0.0003) | agreement  0.72 | by treatment  0.55 (P 0.4725)
+   Vita1b  + T740  LOD all  4.20 | controls  0.27 (P 0.7450) | treated  3.72 (P 0.0007) | agreement -0.14 | by treatment  2.13 (P 0.0212)
+   Vita1c  + T230  LOD all  5.51 | controls  0.95 (P 0.2266) | treated  4.61 (P 0.0001) | agreement  0.87 | by treatment  0.69 (P 0.3664)
+   Vita1d  + T230  LOD all  5.47 | controls  1.13 (P 0.1609) | treated  2.97 (P 0.0035) | agreement  0.99 | by treatment  0.12 (P 0.9125)
+   Vita2a  + T140  LOD all  5.54 | controls  1.93 (P 0.0315) | treated  4.40 (P 0.0002) | agreement  0.98 | by treatment  0.14 (P 0.8861)
+   Vita2b  + T140  LOD all  3.74 | controls  1.68 (P 0.0534) | treated  2.56 (P 0.0085) | agreement  0.90 | by treatment  0.33 (P 0.6829)
+   Vita2c    T770  LOD all  2.49 | controls  0.78 (P 0.3169) | treated  1.86 (P 0.0376) | agreement  0.89 | by treatment  0.22 (P 0.8042)
+   Vita3a  + T1070 LOD all  3.83 | controls  4.07 (P 0.0005) | treated  1.15 (P 0.1766) | agreement  0.72 | by treatment  0.83 (P 0.3037)
+   Vita4a  + T650  LOD all  9.00 | controls  2.55 (P 0.0089) | treated  7.24 (P 0.0000) | agreement  0.92 | by treatment  0.56 (P 0.4653)
+   Vita4b  + T635  LOD all  4.43 | controls  5.99 (P 0.0000) | treated  0.39 (P 0.6159) | agreement  0.95 | by treatment  2.04 (P 0.0251)
+   Vita5a  + T1085 LOD all  4.05 | controls  1.74 (P 0.0596) | treated  3.93 (P 0.0008) | agreement  0.51 | by treatment  1.08 (P 0.1939)
+   Vita6a  + T140  LOD all  4.14 | controls  0.87 (P 0.2664) | treated  3.77 (P 0.0006) | agreement  0.90 | by treatment  0.42 (P 0.5876)
+   Vita6b  + T320  LOD all  5.27 | controls  1.82 (P 0.0395) | treated  4.02 (P 0.0004) | agreement  0.94 | by treatment  0.26 (P 0.7599)
+   Vita9a  + T1055 LOD all  3.45 | controls  2.91 (P 0.0054) | treated  1.15 (P 0.1729) | agreement  0.75 | by treatment  0.67 (P 0.3982)
+   Vita9b  + T1010 LOD all  3.79 | controls  2.81 (P 0.0060) | treated  1.24 (P 0.1405) | agreement  0.99 | by treatment  0.39 (P 0.6248)
+   Vita9c  + T785  LOD all  4.98 | controls  4.77 (P 0.0001) | treated  1.69 (P 0.0528) | agreement  0.87 | by treatment  1.42 (P 0.0898)
+   Vita10a + T980  LOD all  4.29 | controls  4.85 (P 0.0001) | treated  0.90 (P 0.2614) | agreement  0.75 | by treatment  1.33 (P 0.1125)
+   Vita11a + T635  LOD all  4.21 | controls  2.77 (P 0.0056) | treated  2.10 (P 0.0227) | agreement  0.80 | by treatment  0.44 (P 0.5689)
+   Vita11b   T35   LOD all  1.05 | controls  0.13 (P 0.8985) | treated  1.20 (P 0.1405) | agreement  0.69 | by treatment  0.53 (P 0.4918)
+   Vita11c + T35   LOD all  4.91 | controls  1.45 (P 0.0848) | treated  3.70 (P 0.0007) | agreement  0.92 | by treatment  0.37 (P 0.6411)
+   Vita12a   T650  LOD all  2.78 | controls  3.58 (P 0.0010) | treated  0.30 (P 0.7156) | agreement  0.87 | by treatment  1.01 (P 0.2019)
+   Vita13a + T260  LOD all  3.41 | controls  1.59 (P 0.0637) | treated  2.05 (P 0.0250) | agreement  0.59 | by treatment  0.75 (P 0.3318)
+   Vita14a + T65   LOD all  5.36 | controls  4.04 (P 0.0004) | treated  2.64 (P 0.0072) | agreement  0.94 | by treatment  0.48 (P 0.5284)
+   Vita14b + T65   LOD all  3.77 | controls  2.81 (P 0.0050) | treated  1.66 (P 0.0550) | agreement  0.98 | by treatment  0.11 (P 0.9147)
+   Vita15a + T95   LOD all  5.27 | controls  5.29 (P 0.0000) | treated  0.79 (P 0.3082) | agreement  0.93 | by treatment  1.00 (P 0.2036)
+   Vita15b + T95   LOD all  5.73 | controls  5.23 (P 0.0000) | treated  1.86 (P 0.0365) | agreement  0.67 | by treatment  1.33 (P 0.1063)
+   Vita17a + T605  LOD all  4.02 | controls  1.58 (P 0.0657) | treated  2.31 (P 0.0146) | agreement  0.77 | by treatment  0.38 (P 0.6244)
+   Vita18a + T110  LOD all  3.73 | controls  1.19 (P 0.1434) | treated  3.20 (P 0.0022) | agreement  0.99 | by treatment  0.32 (P 0.6875)
+   Of the 25 loci that enter: P < 0.05 in both subgroups for 6, in one for 19, in neither for 0. Agreement above 0 for 24 of them (median 0.90).
+   By treatment: P < 0.05 for 2 of 28 loci (chance: 1.4); smallest P 0.0212 (Vita1b), 0.59 after Bonferroni over the 28 loci.
+
+Both sexes together: Fisher's combination of the two by-treatment P values (4 d.f.), the three smallest, and each after Bonferroni over the 28 loci
+   Vita1b   females P 0.0064, males P 0.0212, combined P 0.0013, corrected 0.038
+   Vita4b   females P 0.1189, males P 0.0251, combined P 0.0204, corrected 0.570
+   Vita15a  females P 0.0507, males P 0.2036, combined P 0.0575, corrected 1.000
+   The locus with the smallest P is the same in the two sexes; by chance that happens once in 28.
+
+A check on the genotypes: the share of mice called as carrying the paternal D allele at the locus's marker (expected 0.50)
+   Vita1a   JL        controls 0.51, treated 0.50
+   Vita1a   UM        controls 0.19, treated 0.51
+   Vita1a   UT        controls 0.37, treated 0.31
+   Vita1a   all sites controls 0.33, treated 0.47
+   Vita1b   JL        controls 0.48, treated 0.49
+   Vita1b   UM        controls 0.27, treated 0.46
+   Vita1b   UT        controls 0.29, treated 0.28
+   Vita1b   all sites controls 0.32, treated 0.44
+   Vita2c   JL        controls 0.50, treated 0.51
+   Vita2c   UM        controls 0.52, treated 0.49
+   Vita2c   UT        controls 0.49, treated 0.49
+   Vita2c   all sites controls 0.50, treated 0.50
+   Where controls and treated mice differ, wrong calls in one subgroup can make a locus-by-treatment interaction by themselves.
+
+A locus-by-drug test with 25,000 mice: the smallest difference of one allele contrast (days) between mice on a drug and the other mice of that sex,
+found with 80% power after Bonferroni over 28 loci (one drug, one sex), among the mice alive at a T-age.
+   T42: residual SD females 172 days, males 223 days; alive 100% and 100%
+      mice on the drug    females: 3 d.f.  1 d.f.     males: 3 d.f.  1 d.f.
+                   250                 99      87               127     113
+                   500                 70      62                91      81
+                 1,000                 51      45                66      58
+                 2,000                 38      33                49      43
+   T740: residual SD females 120 days, males 122 days; alive 82% and 64%
+      mice on the drug    females: 3 d.f.  1 d.f.     males: 3 d.f.  1 d.f.
+                   250                 69      61                70      62
+                   500                 49      44                50      45
+                 1,000                 36      32                37      33
+                 2,000                 27      24                28      25

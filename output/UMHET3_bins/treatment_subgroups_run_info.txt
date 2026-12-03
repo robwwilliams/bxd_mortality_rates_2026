@@ -1,0 +1,5 @@
+Run: 2026-12-02 22:21 CST on METISM5M.local - R version 4.6.1 (2026-06-24)
+Settings: MICE.PLANNED 25000 ; MICE.ON.DRUG 250 500 1000 2000 ; POWER.TAGES 42 740 ; ALPHA 0.05 ; TARGET.POWER 0.8
+Mice: 6438 ; tests: 56 ; seconds: 0
+Inputs (md5): tukey_mice.txt b1a6f8dbde13289fb098bae2e6afc789; tukey_genoprobs.txt.gz b4bacaabbad4a51e46342418dda7784f; tukey_loci.txt 2c6aba8a07050ae23d5e9b17f833a2df; vita_main_effects.txt c7f957118832e9bedfbda773c631929d
+Code (md5): treatment_subgroups.R c0c2ee279a1efe7a857d67f410f5dad6
