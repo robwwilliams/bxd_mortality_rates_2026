@@ -1,6 +1,6 @@
-Run: 2026-12-02 17:53 CST on METISM5M.local - R version 4.6.1 (2026-06-24) - readxl 1.6.0
-Settings: MICE.PLANNED 25000 MAIN.DF 3 CONFIDENCE 0.9 GENOME.LOD 4.1 PRINTED.LOD 3.95 MAX.GENES 125 MAX.LOCI 6 ALPHA 0.05 TARGET.POWER 0.8 CM.PER.MB 0.52
+Run: 2026-12-02 22:21 CST on METISM5M.local - R version 4.6.1 (2026-06-24) - readxl 1.6.0
+Settings: MICE.PLANNED 25000 MAIN.DF 3 CONFIDENCE 0.9 GENOME.LOD 4.1 PRINTED.LOD 3.95 MAX.GENES 125 MAX.LOCI 6 ALPHA 0.05 TARGET.POWER 0.8 CM.PER.MB 0.52 DRUG.LOCI Vita1a Vita1b
 Age classes: early T35 to T364 tested at T42; mid T365 to T739 tested at T365; late T740 to T1100 tested at T740
-Inputs (md5): S_Table_1_All_genes_in_loci_overview_Excel.xlsx 5811c945c1d4613224d826eeebfeda31; S_Table_9_Vita_mapping_results_18Aug2025.xlsx cf575c9f4e54cdf6f392314bc65a257f; S_Table_13_Genetic_features_of_Vita_Soma_loci_15Aug2025.xlsx 76911df6b114a1bb3a78aa984730c4d1; tukey_loci.txt 2c6aba8a07050ae23d5e9b17f833a2df; tukey_mice.txt b1a6f8dbde13289fb098bae2e6afc789; tukey_results.txt e8284022bb8fa1b0c311204e303b1791
-Code (md5): nominate_bins.R a9a7361d6574c18371dd15b7551218df
+Inputs (md5): S_Table_1_All_genes_in_loci_overview_Excel.xlsx 5811c945c1d4613224d826eeebfeda31; S_Table_9_Vita_mapping_results_18Aug2025.xlsx cf575c9f4e54cdf6f392314bc65a257f; S_Table_13_Genetic_features_of_Vita_Soma_loci_15Aug2025.xlsx 76911df6b114a1bb3a78aa984730c4d1; tukey_loci.txt 2c6aba8a07050ae23d5e9b17f833a2df; tukey_mice.txt b1a6f8dbde13289fb098bae2e6afc789; tukey_results.txt e8284022bb8fa1b0c311204e303b1791; bxd_support.txt c55763e8e0a5755d5373e1cb316d8db5
+Code (md5): nominate_bins.R d9e1c4fbb691662780cb21082703f49c
 Bins: 19 loci in 6 bins; 27 pairs

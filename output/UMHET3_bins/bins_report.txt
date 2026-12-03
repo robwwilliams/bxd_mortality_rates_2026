@@ -20,20 +20,25 @@ Mice now 6438; growth 3.88-fold. Cautious end: the lower 90% limit of each signa
    Under the printed line (LOD 3.95) the loci that pass are the same
    Largest LOD today between 2.0 and the entry line (in if their LODs hold up): female Vita1c, Vita3a, Vita11a, Vita11c, Vita13a, Vita14a, Vita15a, Vita18a; male Vita2c, Vita12a
 
+   Replicated in BXD females (bxd_support.R): Vita1a (chow; 9 of 14 genes in the BXD interval), Vita9b (chow; 144 of 259 genes in the BXD interval), Vita1b (high fat; 11 of 43 genes in the BXD interval), Vita2c (high fat; 123 of 238 genes in the BXD interval)
+   Of the 10 loci that pass the LOD line in UM-HET3 females, 4 are replicated in BXD females; of the 18 that do not, 0 (Fisher's exact test, one-sided P 0.010)
+   Loci whose effect a drug changes (Rob's statement on rapamycin; not tested here): Vita1a, Vita1b
+
 3. The bins. LOD: largest in the sex today -> expected (cautious end); range: T-ages with the LOD within 1 of it; other sex: largest LOD in the other sex;
-   by sex: largest locus-by-sex LOD; genes: protein-coding genes in the interval today -> expected (cautious end); * the anchor (fewest genes)
+   by sex: largest locus-by-sex LOD; genes: protein-coding genes in the interval today -> expected (cautious end); * the anchor (first kept);
+   [drug]: a drug changes its effect (Rob); [BXD n]: replicated in BXD females, n genes in the BXD interval. Order: drug, BXD, fewest expected genes
    female, early (tested at T42; 3037 mice now, residual SD 172 days): 2 loci, 1 pairs
       Vita9a  * LOD 5.71 -> 20.3 (11.7) at T170  range T35 to T695; other sex 3.45; by sex 5.80; genes 371 ->  96 (171)
       Vita2a    LOD 4.96 -> 17.4 ( 9.5) at T65   range T35 to T605; other sex 5.54; by sex 9.78; genes 431 -> 111 (200)
    female, mid (tested at T365; 3011 mice now, residual SD 162 days): 3 loci, 3 pairs
-      Vita1a  * LOD 3.35 -> 11.1 ( 5.2) at T590  range T35 to T860; other sex 4.84; by sex 1.40; genes  14 ->   4 (  6)
+      Vita1a  * LOD 3.35 -> 11.1 ( 5.2) at T590  range T35 to T860; other sex 4.84; by sex 1.40; genes  14 ->   4 (  6) [drug] [BXD 9]
+      Vita2c    LOD 8.13 -> 29.7 (18.9) at T545  range T35 to T590; other sex 2.49; by sex 7.31; genes 238 ->  61 ( 98) [BXD 123]
       Vita12a   LOD 3.02 ->  9.8 ( 4.3) at T635  range T215 to T740; other sex 2.78; by sex 0.94; genes 172 ->  44 ( 82)
-      Vita2c    LOD 8.13 -> 29.7 (18.9) at T545  range T35 to T590; other sex 2.49; by sex 7.31; genes 238 ->  61 ( 98)
       Vita2b    LOD 6.57 -> 23.6 (14.2) at T545  range T35 to T605; other sex 3.74; by sex 8.62; genes 265 ->  68 (114)   LEFT OUT: same chromosome as Vita2c
    female, late (tested at T740; 2487 mice now, residual SD 120 days): 2 loci, 1 pairs
-      Vita1b  * LOD 4.55 -> 15.8 ( 8.4) at T770  range T35 to T785; other sex 4.20; by sex 0.62; genes  43 ->  11 ( 18)
-      Vita9c    LOD 3.15 -> 10.4 ( 4.7) at T1070 range T950 to T1085; other sex 4.98; by sex 2.73; genes 206 ->  53 ( 94)
-      Vita9b    LOD 4.12 -> 14.1 ( 7.2) at T1040 range T1025 to T1055; other sex 3.79; by sex 2.11; genes 259 ->  67 (113)   LEFT OUT: same chromosome as Vita9c
+      Vita1b  * LOD 4.55 -> 15.8 ( 8.4) at T770  range T35 to T785; other sex 4.20; by sex 0.62; genes  43 ->  11 ( 18) [drug] [BXD 11]
+      Vita9b    LOD 4.12 -> 14.1 ( 7.2) at T1040 range T1025 to T1055; other sex 3.79; by sex 2.11; genes 259 ->  67 (113) [BXD 144]
+      Vita9c    LOD 3.15 -> 10.4 ( 4.7) at T1070 range T950 to T1085; other sex 4.98; by sex 2.73; genes 206 ->  53 ( 94)   LEFT OUT: same chromosome as Vita9b
       Vita11b   LOD 4.07 -> 13.9 ( 7.1) at T1040 range T65 to T1055; other sex 1.05; by sex 3.45; genes 896 -> 231 (478)   LEFT OUT: too many genes
    male, early (tested at T42; 3401 mice now, residual SD 223 days): 6 loci, 15 pairs
       Vita14b * LOD 3.77 -> 12.8 ( 6.3) at T65   range T35 to T860; other sex 1.82; by sex 1.80; genes  67 ->  17 ( 33)
@@ -55,12 +60,12 @@ Mice now 6438; growth 3.88-fold. Cautious end: the lower 90% limit of each signa
       Vita4b    LOD 4.43 -> 15.3 ( 8.0) at T635  range T530 to T650; other sex 1.69; by sex 3.64; genes 368 ->  95 (188)   LEFT OUT: same chromosome as Vita4a
       Vita17a   LOD 4.02 -> 13.7 ( 6.9) at T605  range T35 to T830; other sex 1.78; by sex 2.24; genes 899 -> 232 (436)   LEFT OUT: too many genes
    male, late (tested at T740; 2190 mice now, residual SD 122 days): 4 loci, 6 pairs
-      Vita1a  * LOD 4.84 -> 16.9 ( 9.2) at T815  range T800 to T890; other sex 3.35; by sex 1.40; genes  14 ->   4 (  6)
-      Vita1b    LOD 4.20 -> 14.4 ( 7.4) at T740  range T245 to T830; other sex 4.55; by sex 0.62; genes  43 ->  11 ( 18)   LEFT OUT: same chromosome as Vita1a
-      Vita9c    LOD 4.98 -> 17.5 ( 9.6) at T785  range T710 to T830; other sex 3.15; by sex 2.73; genes 206 ->  53 ( 94)
+      Vita1a  * LOD 4.84 -> 16.9 ( 9.2) at T815  range T800 to T890; other sex 3.35; by sex 1.40; genes  14 ->   4 (  6) [drug] [BXD 9]
+      Vita1b    LOD 4.20 -> 14.4 ( 7.4) at T740  range T245 to T830; other sex 4.55; by sex 0.62; genes  43 ->  11 ( 18) [drug] [BXD 11]   LEFT OUT: same chromosome as Vita1a
+      Vita9b    LOD 3.79 -> 12.8 ( 6.3) at T1010 range T710 to T1040; other sex 4.12; by sex 2.11; genes 259 ->  67 (113) [BXD 144]
+      Vita9c    LOD 4.98 -> 17.5 ( 9.6) at T785  range T710 to T830; other sex 3.15; by sex 2.73; genes 206 ->  53 ( 94)   LEFT OUT: same chromosome as Vita9b
       Vita5a    LOD 4.05 -> 13.8 ( 7.0) at T1085 range T1055 to T1100; other sex 1.16; by sex 2.91; genes 213 ->  55 (114)
-      Vita9b    LOD 3.79 -> 12.8 ( 6.3) at T1010 range T710 to T1040; other sex 4.12; by sex 2.11; genes 259 ->  67 (113)   LEFT OUT: same chromosome as Vita9c
-      Vita9a    LOD 3.45 -> 11.5 ( 5.4) at T1055 range T920 to T1055; other sex 5.71; by sex 5.80; genes 371 ->  96 (171)   LEFT OUT: same chromosome as Vita9c
+      Vita9a    LOD 3.45 -> 11.5 ( 5.4) at T1055 range T920 to T1055; other sex 5.71; by sex 5.80; genes 371 ->  96 (171)   LEFT OUT: same chromosome as Vita9b
       Vita10a   LOD 4.29 -> 14.8 ( 7.7) at T980  range T965 to T1010; other sex 1.27; by sex 1.33; genes 421 -> 108 (214)
       Vita3a    LOD 3.83 -> 13.0 ( 6.4) at T1070 range T1070 to T1085; other sex 2.73; by sex 3.07; genes 628 -> 162 (327)   LEFT OUT: too many genes
 
@@ -73,33 +78,35 @@ Mice now 6438; growth 3.88-fold. Cautious end: the lower 90% limit of each signa
    male   mid   9 d.f.: now  72, with 25000  36 | 1 d.f.: now  55, with 25000  28
    male   late  9 d.f.: now  54, with 25000  27 | 1 d.f.: now  41, with 25000  21
 
-5. The nominated pairs in the mice already typed (9 d.f. test, F-test P; corrected: x 27 pairs). gene pairs: the product of the two loci's gene counts, today -> expected
-   female early T42  Vita9a   x Vita2a   LOD 1.05, P 0.8518, corrected 1.00; gene pairs 159,901 -> 10,604
-   female mid   T365 Vita1a   x Vita12a  LOD 1.39, P 0.7060, corrected 1.00; gene pairs   2,408 ->   160
-   female mid   T365 Vita1a   x Vita2c   LOD 1.40, P 0.6994, corrected 1.00; gene pairs   3,332 ->   221
-   female mid   T365 Vita12a  x Vita2c   LOD 1.34, P 0.7283, corrected 1.00; gene pairs  40,936 -> 2,715
-   female late  T740 Vita1b   x Vita9c   LOD 1.82, P 0.5039, corrected 1.00; gene pairs   8,858 ->   587
-   male   early T42  Vita14b  x Vita15b  LOD 3.31, P 0.0872, corrected 1.00; gene pairs   8,241 ->   547
-   male   early T42  Vita14b  x Vita6a   LOD 2.31, P 0.3055, corrected 1.00; gene pairs   9,581 ->   635
-   male   early T42  Vita14b  x Vita1c   LOD 1.69, P 0.5633, corrected 1.00; gene pairs  13,400 ->   889
-   male   early T42  Vita14b  x Vita2b   LOD 4.60, P 0.0125, corrected 0.34; gene pairs  17,755 -> 1,177
-   male   early T42  Vita14b  x Vita18a  LOD 2.68, P 0.1999, corrected 1.00; gene pairs  23,584 -> 1,564
-   male   early T42  Vita15b  x Vita6a   LOD 2.30, P 0.3089, corrected 1.00; gene pairs  17,589 -> 1,166
-   male   early T42  Vita15b  x Vita1c   LOD 1.92, P 0.4587, corrected 1.00; gene pairs  24,600 -> 1,631
-   male   early T42  Vita15b  x Vita2b   LOD 1.95, P 0.4464, corrected 1.00; gene pairs  32,595 -> 2,162
-   male   early T42  Vita15b  x Vita18a  LOD 1.28, P 0.7526, corrected 1.00; gene pairs  43,296 -> 2,871
-   male   early T42  Vita6a   x Vita1c   LOD 1.24, P 0.7725, corrected 1.00; gene pairs  28,600 -> 1,897
-   male   early T42  Vita6a   x Vita2b   LOD 1.28, P 0.7561, corrected 1.00; gene pairs  37,895 -> 2,513
-   male   early T42  Vita6a   x Vita18a  LOD 2.42, P 0.2710, corrected 1.00; gene pairs  50,336 -> 3,338
-   male   early T42  Vita1c   x Vita2b   LOD 1.41, P 0.6964, corrected 1.00; gene pairs  53,000 -> 3,515
-   male   early T42  Vita1c   x Vita18a  LOD 1.01, P 0.8663, corrected 1.00; gene pairs  70,400 -> 4,669
-   male   early T42  Vita2b   x Vita18a  LOD 1.91, P 0.4625, corrected 1.00; gene pairs  93,280 -> 6,186
-   male   mid   T365 Vita11a  x Vita4a   LOD 0.90, P 0.9035, corrected 1.00; gene pairs  35,882 -> 2,380
-   male   late  T740 Vita1a   x Vita9c   LOD 0.72, P 0.9531, corrected 1.00; gene pairs   2,884 ->   191
-   male   late  T740 Vita1a   x Vita5a   LOD 1.00, P 0.8713, corrected 1.00; gene pairs   2,982 ->   198
-   male   late  T740 Vita1a   x Vita10a  LOD 1.29, P 0.7529, corrected 1.00; gene pairs   5,894 ->   391
-   male   late  T740 Vita9c   x Vita5a   LOD 2.34, P 0.2984, corrected 1.00; gene pairs  43,878 -> 2,910
-   male   late  T740 Vita9c   x Vita10a  LOD 2.90, P 0.1542, corrected 1.00; gene pairs  86,726 -> 5,751
-   male   late  T740 Vita5a   x Vita10a  LOD 2.69, P 0.1996, corrected 1.00; gene pairs  89,673 -> 5,947
-   P < 0.05 in 1 of 27 pairs (chance: 1.4); smallest corrected P 0.34; mean LOD 1.86 (chance 1.95)
+5. The nominated pairs in the mice already typed (9 d.f. test, F-test P; corrected: x 27 pairs). gene pairs: the product of the two loci's gene counts,
+   today -> today with the BXD intervals -> expected
+   female early T42  Vita9a   x Vita2a   LOD 1.05, P 0.8518, corrected 1.00; gene pairs 159,901 -> 159,901 -> 10,604
+   female mid   T365 Vita1a   x Vita2c   LOD 1.40, P 0.6994, corrected 1.00; gene pairs   3,332 ->   1,107 ->   221
+   female mid   T365 Vita1a   x Vita12a  LOD 1.39, P 0.7060, corrected 1.00; gene pairs   2,408 ->   1,548 ->   160
+   female mid   T365 Vita2c   x Vita12a  LOD 1.34, P 0.7283, corrected 1.00; gene pairs  40,936 ->  21,156 -> 2,715
+   female late  T740 Vita1b   x Vita9b   LOD 3.21, P 0.1010, corrected 1.00; gene pairs  11,137 ->   1,584 ->   734
+   male   early T42  Vita14b  x Vita15b  LOD 3.31, P 0.0872, corrected 1.00; gene pairs   8,241 ->   8,241 ->   547
+   male   early T42  Vita14b  x Vita6a   LOD 2.31, P 0.3055, corrected 1.00; gene pairs   9,581 ->   9,581 ->   635
+   male   early T42  Vita14b  x Vita1c   LOD 1.69, P 0.5633, corrected 1.00; gene pairs  13,400 ->  13,400 ->   889
+   male   early T42  Vita14b  x Vita2b   LOD 4.60, P 0.0125, corrected 0.34; gene pairs  17,755 ->  17,755 -> 1,177
+   male   early T42  Vita14b  x Vita18a  LOD 2.68, P 0.1999, corrected 1.00; gene pairs  23,584 ->  23,584 -> 1,564
+   male   early T42  Vita15b  x Vita6a   LOD 2.30, P 0.3089, corrected 1.00; gene pairs  17,589 ->  17,589 -> 1,166
+   male   early T42  Vita15b  x Vita1c   LOD 1.92, P 0.4587, corrected 1.00; gene pairs  24,600 ->  24,600 -> 1,631
+   male   early T42  Vita15b  x Vita2b   LOD 1.95, P 0.4464, corrected 1.00; gene pairs  32,595 ->  32,595 -> 2,162
+   male   early T42  Vita15b  x Vita18a  LOD 1.28, P 0.7526, corrected 1.00; gene pairs  43,296 ->  43,296 -> 2,871
+   male   early T42  Vita6a   x Vita1c   LOD 1.24, P 0.7725, corrected 1.00; gene pairs  28,600 ->  28,600 -> 1,897
+   male   early T42  Vita6a   x Vita2b   LOD 1.28, P 0.7561, corrected 1.00; gene pairs  37,895 ->  37,895 -> 2,513
+   male   early T42  Vita6a   x Vita18a  LOD 2.42, P 0.2710, corrected 1.00; gene pairs  50,336 ->  50,336 -> 3,338
+   male   early T42  Vita1c   x Vita2b   LOD 1.41, P 0.6964, corrected 1.00; gene pairs  53,000 ->  53,000 -> 3,515
+   male   early T42  Vita1c   x Vita18a  LOD 1.01, P 0.8663, corrected 1.00; gene pairs  70,400 ->  70,400 -> 4,669
+   male   early T42  Vita2b   x Vita18a  LOD 1.91, P 0.4625, corrected 1.00; gene pairs  93,280 ->  93,280 -> 6,186
+   male   mid   T365 Vita11a  x Vita4a   LOD 0.90, P 0.9035, corrected 1.00; gene pairs  35,882 ->  35,882 -> 2,380
+   male   late  T740 Vita1a   x Vita9b   LOD 1.61, P 0.6022, corrected 1.00; gene pairs   3,626 ->   1,296 ->   240
+   male   late  T740 Vita1a   x Vita5a   LOD 1.00, P 0.8713, corrected 1.00; gene pairs   2,982 ->   1,917 ->   198
+   male   late  T740 Vita1a   x Vita10a  LOD 1.29, P 0.7529, corrected 1.00; gene pairs   5,894 ->   3,789 ->   391
+   male   late  T740 Vita9b   x Vita5a   LOD 2.38, P 0.2881, corrected 1.00; gene pairs  55,167 ->  30,672 -> 3,658
+   male   late  T740 Vita9b   x Vita10a  LOD 2.75, P 0.1845, corrected 1.00; gene pairs 109,039 ->  60,624 -> 7,231
+   male   late  T740 Vita5a   x Vita10a  LOD 2.69, P 0.1996, corrected 1.00; gene pairs  89,673 ->  89,673 -> 5,947
+   P < 0.05 in 1 of 27 pairs (chance: 1.4); smallest corrected P 0.34; mean LOD 1.94 (chance 1.95)
+   The 9 pairs with a locus replicated in BXD: gene pairs today median 5,894; with the BXD intervals 1,917
    Gene pairs per nominated pair: today median 28,600 (2,408 to 159,901); expected median 1,897 (160 to 10,604)
