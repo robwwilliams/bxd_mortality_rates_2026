@@ -1,0 +1,5 @@
+Run: 2026-12-02 22:21 CST on METISM5M.local - R version 4.6.1 (2026-06-24) - readxl 1.6.0
+Settings: REPLICATION.SHARE 0.025 ; WINDOW.STEP 0.25 ; LOD.DROP 1.5 ; STABLE.TO CD 770 HF 620 ; GENOME.LINE CD 4.43 HF 4.43
+Loci: 28 ; markers: 21056 ; seconds: 9
+Inputs (md5): qtl2_CD_means_equal_Progressive.txt.gz f0d4f05b4bac6329ad858d135e4ff6d6; qtl2_HF_means_equal_Progressive.txt.gz 71e91e9dafb58bbd10e3c1fc796232dc; qtl2_CD_meansF1_add_Progressive.txt.gz 8d1ac4086a359a28dc640ecb3f18f941; qtl2_HF_meansF1_add_Progressive.txt.gz 7fa8114690e6000621778263023ecfa3; S_Table_1_All_genes_in_loci_overview_Excel.xlsx 5811c945c1d4613224d826eeebfeda31
+Code (md5): bxd_support.R 27965455d7605cfb1b2da1d0a05a027c

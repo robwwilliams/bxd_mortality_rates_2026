@@ -1,0 +1,54 @@
+Vita loci of UM-HET3 mice in BXD females (exploratory; no model fitted; maps of strain means read from data/bxd_maps)
+Replication is by position only: BXD compares D with B, UM-HET3 compares B with C and D with H, so signs cannot be compared.
+
+1. Each Vita locus on each diet: the largest -log10 P of the BXD map inside its interval, and the share of same-length windows anywhere on the
+   autosomes with a value at least as large. Replicated: share <= 0.025 on either diet. *: at or above the genome-wide 5% line for one T-age.
+   Vita1a   Chr 1    0.0 to   8.0 Mb (  5.5 cM)   chow      6.26* at    5.0 Mb, T770 D longer, share 0.001 REPLICATED   high fat  2.66  at    5.2 Mb, T560 D longer, share 0.050           
+   Vita1b   Chr 1   16.0 to  31.1 Mb ( 18.0 cM)   chow      2.20  at   28.8 Mb, T110 D longer, share 0.218              high fat  5.01* at   23.5 Mb, T20  D longer, share 0.006 REPLICATED
+   Vita1c   Chr 1  101.4 to 148.6 Mb ( 43.4 cM)   chow      1.64  at  146.7 Mb, T380 D longer, share 0.754              high fat  0.94  at  118.9 Mb, T590 B longer, share 0.985           
+   Vita1d   Chr 1  151.7 to 176.3 Mb ( 44.5 cM)   chow      1.29  at  159.7 Mb, T590 D longer, share 0.918              high fat  2.22  at  176.1 Mb, T440 B longer, share 0.291           
+   Vita2a   Chr 2   71.8 to 110.9 Mb ( 41.2 cM)   chow      1.97  at   80.1 Mb, T320 B longer, share 0.527              high fat  2.19  at  109.6 Mb, T260 B longer, share 0.306           
+   Vita2b   Chr 2  110.9 to 130.9 Mb ( 23.1 cM)   chow      1.34  at  115.4 Mb, T590 B longer, share 0.778              high fat  1.67  at  128.2 Mb, T560 B longer, share 0.464           
+   Vita2c   Chr 2  132.8 to 158.4 Mb ( 19.4 cM)   chow      3.15  at  157.3 Mb, T110 B longer, share 0.058              high fat  4.85* at  157.5 Mb, T260 B longer, share 0.014 REPLICATED
+   Vita3a   Chr 3   42.2 to 121.5 Mb ( 61.9 cM)   chow      2.41  at   98.3 Mb, T110 D longer, share 0.396              high fat  3.05  at   63.7 Mb, T380 D longer, share 0.109           
+   Vita4a   Chr 4   38.9 to  63.3 Mb ( 15.4 cM)   chow      1.34  at   44.0 Mb, T110 B longer, share 0.675              high fat  1.55  at   43.0 Mb, T320 B longer, share 0.436           
+   Vita4b   Chr 4  132.4 to 156.0 Mb ( 36.7 cM)   chow      1.62  at  132.4 Mb, T770 B longer, share 0.728              high fat  1.60  at  154.3 Mb, T110 B longer, share 0.620           
+   Vita5a   Chr 5   36.6 to  90.2 Mb ( 75.2 cM)   chow      2.76  at   53.7 Mb, T80  D longer, share 0.307              high fat  2.74  at   57.5 Mb, T140 D longer, share 0.170           
+   Vita6a   Chr 6   97.3 to 122.3 Mb ( 36.5 cM)   chow      2.91  at  115.2 Mb, T290 D longer, share 0.118              high fat  1.43  at  121.2 Mb, T170 D longer, share 0.734           
+   Vita6b   Chr 6  108.1 to 149.7 Mb (114.2 cM)   chow      2.91  at  115.2 Mb, T290 D longer, share 0.396              high fat  1.66  at  147.7 Mb, T20  B longer, share 0.880           
+   Vita9a   Chr 9   13.4 to  44.7 Mb ( 52.9 cM)   chow      1.57  at   15.2 Mb, T590 B longer, share 0.868              high fat  1.16  at   42.0 Mb, T590 B longer, share 0.929           
+   Vita9b   Chr 9   95.3 to 116.5 Mb ( 55.0 cM)   chow      4.47* at  106.9 Mb, T680 B longer, share 0.015 REPLICATED   high fat  2.38  at  102.5 Mb, T440 B longer, share 0.250           
+   Vita9c   Chr 9  108.1 to 124.4 Mb ( 26.3 cM)   chow      3.55  at  111.5 Mb, T710 B longer, share 0.027              high fat  1.96  at  110.6 Mb, T410 B longer, share 0.361           
+   Vita10a  Chr 10  56.7 to 100.5 Mb ( 55.4 cM)   chow      2.91  at   66.6 Mb, T680 D longer, share 0.189              high fat  3.18  at   64.7 Mb, T530 D longer, share 0.075           
+   Vita11a  Chr 11   0.0 to  30.1 Mb ( 57.8 cM)   chow      2.53  at   11.6 Mb, T560 D longer, share 0.326              high fat  2.07  at   20.6 Mb, T440 D longer, share 0.472           
+   Vita11b  Chr 11  59.0 to 109.4 Mb (119.7 cM)   chow      2.17  at   77.7 Mb, T20  D longer, share 0.808              high fat  2.72  at   90.6 Mb, T440 D longer, share 0.294           
+   Vita11c  Chr 11  97.9 to 119.3 Mb ( 51.9 cM)   chow      1.76  at  104.6 Mb, T20  D longer, share 0.724              high fat  1.45  at  105.0 Mb, T620 B longer, share 0.764           
+   Vita12a  Chr 12  99.6 to 120.1 Mb ( 46.2 cM)   chow      1.81  at  110.4 Mb, T110 D longer, share 0.628              high fat  1.68  at  110.7 Mb, T290 D longer, share 0.646           
+   Vita13a  Chr 13  47.9 to 114.9 Mb (101.6 cM)   chow      2.03  at  110.6 Mb, T710 D longer, share 0.804              high fat  1.86  at   81.1 Mb, T500 D longer, share 0.769           
+   Vita14a  Chr 14  62.6 to 101.4 Mb ( 65.2 cM)   chow      2.22  at   62.7 Mb, T590 B longer, share 0.465              high fat  1.07  at   92.9 Mb, T620 B longer, share 0.990           
+   Vita14b  Chr 14  78.4 to 120.3 Mb ( 84.4 cM)   chow      1.74  at  105.4 Mb, T500 B longer, share 0.880              high fat  1.32  at  119.4 Mb, T470 D longer, share 0.897           
+   Vita15a  Chr 15  55.5 to  88.4 Mb ( 47.5 cM)   chow      1.74  at   60.0 Mb, T380 B longer, share 0.711              high fat  1.87  at   63.0 Mb, T350 B longer, share 0.553           
+   Vita15b  Chr 15  99.3 to 104.0 Mb (  7.8 cM)   chow      2.01  at  103.1 Mb, T260 D longer, share 0.177              high fat  0.60  at  102.3 Mb, T440 B longer, share 0.927           
+   Vita17a  Chr 17   0.0 to  73.7 Mb ( 64.5 cM)   chow      1.97  at   61.3 Mb, T620 D longer, share 0.666              high fat  1.45  at   68.1 Mb, T440 B longer, share 0.827           
+   Vita18a  Chr 18  33.2 to  81.0 Mb ( 80.6 cM)   chow      1.58  at   60.2 Mb, T770 D longer, share 0.951              high fat  2.13  at   78.8 Mb, T410 B longer, share 0.503           
+
+   Replicated: 4 locus-diet tests of 56 (4 loci). Chance alone gives 1.4 tests.
+
+2. The replicated loci: the BXD 1.5-LOD interval, from strain means and from strain and F1 means together (same T-age), and the protein-coding
+   genes of the Vita locus that each overlaps
+   Vita1a   chow     T770 strain means:   4.86 to  10.43 Mb,   9 of  14 genes: Atp6v1h Rb1cc1 Rgs20 St18 Tcea1 Oprk1 Pcmtd1 Alkal1 Npbwr1
+                     T770 with the F1s:   4.86 to   5.52 Mb,   3 of  14 genes: Atp6v1h Rgs20 Tcea1
+   Vita9b   chow     T680 strain means: 103.89 to 110.36 Mb, 144 of 259 genes
+                     T680 with the F1s: 103.89 to 107.69 Mb,  66 of 259 genes
+   Vita1b   high fat T20  strain means:  22.37 to  25.53 Mb,  11 of  42 genes: Col19a1 Col9a1 Lmbrd1 Sdhaf4 Rims1 Fam135a B3gat2 Adgrb3 Smap1 Ogfrl1 Ppp1r14bl
+                     T20  with the F1s:  22.37 to  25.38 Mb,  11 of  42 genes: Col19a1 Col9a1 Lmbrd1 Sdhaf4 Rims1 Fam135a B3gat2 Adgrb3 Smap1 Ogfrl1 Ppp1r14bl
+   Vita2c   high fat T260 strain means: 152.47 to 159.04 Mb, 123 of 238 genes
+                     T260 with the F1s: 152.47 to 159.04 Mb, 123 of 238 genes
+
+3. From the BXD side. The Vita intervals cover 39% of the BXD autosomal map (cM). The strongest marker of each autosome that reaches the
+   genome-wide 5% line for one T-age (strain means), and the Vita interval that holds it
+   chow     Chr 1     5.0 Mb, -log10 P 6.26: inside Vita1a
+   chow     Chr 9   106.9 Mb, -log10 P 4.47: inside Vita9b
+   high fat Chr 1    23.5 Mb, -log10 P 5.01: inside Vita1b
+   high fat Chr 2   157.5 Mb, -log10 P 4.85: inside Vita2c
+   4 of 4 lie inside a Vita interval. Chance of at least that many, each with chance 0.39: 0.024
