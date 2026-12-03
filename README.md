@@ -164,8 +164,10 @@ Rscript UMHET3/Figures_Part3.R             # Figs 9-11
   - fits of mortality level and MRDT by Vita1a and Vita1b genotype, by sex, and by site and cohort;
   - Figs 9–11;
   - the pairwise interaction tests of Arends et al. 2026 on their own degrees of freedom, with Tukey's 1 d.f. test, control markers and permutations (`tukey_inputs.R`, `tukey_interactions.R`; inputs in `UMHET3/inputs/`).
-  - power to detect an interaction between two loci, against the number of mice and the size of the interaction (`epistasis_power.R`; report in `notes/Report_UMHET3_Epistasis_Power_02Dec2026_v3`).
+  - power to detect an interaction between two loci, against the number of mice and the size of the interaction (`epistasis_power.R`; report in `notes/Report_UMHET3_Epistasis_Power_02Dec2026_v4`).
   - the same interaction test with the sexes pooled, with control markers and permutations (`pooled_interactions.R`); one anchor locus against the other Vita loci (`anchor_pairs.R`); and bins of Vita loci for a focused pair scan, nominated from main effects as expected with 25,000 mice (`nominate_bins.R`, which reads Supplementary Tables 1, 9 and 13 from `data/local/`). All exploratory.
+  - two more factors for those bins: which Vita loci also show in BXD females, with the BXD 1.5-LOD interval of each (`bxd_support.R`), and each Vita locus in controls and in drug-treated mice, with the power of a locus-by-drug test (`treatment_subgroups.R`). Exploratory.
+- [data/bxd_maps/](./data/bxd_maps/) holds copies of four BXD lifespan maps (strain means, chow and high fat, without and with the F1s) made in the fork robwwilliams/BxDLifeSpan, for `UMHET3/bxd_support.R`.
 - [data/corrected/](./data/corrected/) holds our corrections to tables in `data/original/` (which stay as received), with the recorded values kept alongside.
 - [data/umhet3/](./data/umhet3/) holds the clean copy of Arends et al. Supplementary Table 2, with a README on its columns and on the genotype problem.
 - [tools/](./tools/) holds `svg2png.py`, `build_report.py` (Markdown note to HTML, Word, PDF and ZIP), `html2pdf.swift` and `pdftext.swift` (PDFs with macOS's own WebKit and PDFKit), and `digitize_km.py` (survival curves read from published figures).
