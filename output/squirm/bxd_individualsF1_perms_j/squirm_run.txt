@@ -1,0 +1,11 @@
+job: bxd_individualsF1_perms_j
+branch: squirm/bxd_individualsF1_perms_j
+commit: efbf98d47daf4a557044592d3abc4d8c5f62921d
+exit: 0
+cores: 3
+memory stated: 6 GB
+running: 53108 s
+start to end: 61539 s
+pauses: 8
+machine: ATHENA, Apple M5 Max, 18 cores, 36 GB, macOS 27.2.1
+R: Rscript (R) version 4.6.2 (2026-10-29)
